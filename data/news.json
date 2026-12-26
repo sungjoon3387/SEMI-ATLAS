@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T09:58:43.754754+09:00",
- "updated_kr": "2026년 12월 25일 09:58",
+ "updated": "2026-12-26T09:45:46.738606+09:00",
+ "updated_kr": "2026년 12월 26일 09:45",
  "count": 160,
  "cats": [
   {
@@ -25,14 +25,6 @@
   }
  ],
  "trend": [
-  {
-   "date": "2026-12-12",
-   "foundry": 4,
-   "pkg": 0,
-   "memory": 4,
-   "equip": 6,
-   "market": 36
-  },
   {
    "date": "2026-12-13",
    "foundry": 6,
@@ -136,9 +128,257 @@
    "memory": 1,
    "equip": 2,
    "market": 18
+  },
+  {
+   "date": "2026-12-26",
+   "foundry": 4,
+   "pkg": 0,
+   "memory": 2,
+   "equip": 1,
+   "market": 8
   }
  ],
  "items": [
+  {
+   "title": "HBM4가 바꾼 판도…내년 1위 탈환 노리는 삼성전자",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83cDNpSnNmSWxCbWQwSmk3Q3pCdm9IOVZMNUY1ZnBEdldzQVNkaVVZMTdLTjF2ZVFNbEpJZU4wa3FuM0VscDlOelljOFhWR19mNmNodE1ocTFRVVJ6bDk4cg?oc=5",
+   "source": "아시아경제",
+   "summary": "HBM4가 바꾼 판도…내년 1위 탈환 노리는 삼성전자 아시아경제",
+   "published": "2026-12-26T09:00:00+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "memory"
+   ],
+   "samsung": true,
+   "score": 13.87,
+   "feed": "삼성 파운드리"
+  },
+  {
+   "title": "인텔도 TSMC 2나노 택했다…차세대 CPU 칩 외주 확대[대만칩통신]",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FTF9MOXZkNUs2M3JFYVVyOFZmYWdnUFVKeERtRElOUXIxX2h2Y0JfdWZVVFdlbUlXTHY1S3JGUDZmWVNWZ1lGdVlucXhkem8zb0k4VFJJdnVTNFZaTno3Zg?oc=5",
+   "source": "아시아경제",
+   "summary": "인텔도 TSMC 2나노 택했다…차세대 CPU 칩 외주 확대[대만칩통신] 아시아경제",
+   "published": "2026-12-26T08:00:00+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 10.71,
+   "feed": "TSMC"
+  },
+  {
+   "title": "삼성전기·SKC·LG이노텍 2028년 양산 정조준…TSMC·일본 장벽 넘는다",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tRWpFYlV1dy1XZUZHSlhzOVhqN0taYkJNd0x3X3E2SGpaWFVlTXc3Q2pTaEpoYzRXRkVsZlNOR2dNOUg4MjByWmY4ZzJiS1VibzFXQjVERTJGMndRMFBKSUh3RWlrZWZBaDJHUEdidkJEUVd4?oc=5",
+   "source": "파이낸셜포스트",
+   "summary": "삼성전기·SKC·LG이노텍 2028년 양산 정조준…TSMC·일본 장벽 넘는다 파이낸셜포스트",
+   "published": "2026-12-26T07:00:00+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": true,
+   "score": 9.54,
+   "feed": "TSMC"
+  },
+  {
+   "title": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkWHlldlk1RnVVWXhFZzk2QlplWGlBVnhRbDU1REY4T1YwV2J3cWFjdklOckF0U3NZUHlxY21RU285c3dJSVBnTko1dUd6MmVoVkpFWGd2Rm0ybmx4a3V2UFFYcnY0QVE2Q3Awb0cwQjhzZUFGMVE?oc=5",
+   "source": "BigGo Finance",
+   "summary": "Intel Weighs TSMC 2nm for Next-Gen CPU Core Compute Die, Shaking Up Foundry Landscape BigGo Finance",
+   "published": "2026-12-26T08:35:00+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 7.8,
+   "feed": "Foundry EN"
+  },
+  {
+   "title": "Intel Also Opts for TSMC's 2nm Process... Expands Outsourcing of Next-Gen CPU Chips [Taiwan Chip Watch]",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUZkZfbXNvbFB4QS1VQTRqZWRwT2k0VGdRRUlpcnM2QmkzWkl0MXJIUHNGNlZmTFpZekEzM3lzUXRFQWUyVGVtX192VFlwOGJQem5RYzdiSmVFV3JkT3JscnZQbTQ?oc=5",
+   "source": "아시아경제",
+   "summary": "Intel Also Opts for TSMC's 2nm Process... Expands Outsourcing of Next-Gen CPU Chips [Taiwan Chip Watch] 아시아경제",
+   "published": "2026-12-26T08:00:00+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 7.71,
+   "feed": "Foundry EN"
+  },
+  {
+   "title": "[격변 2026] 메모리가 지배한 1년…전자산업 수익지도 다시 썼다",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNTVMzUk03ZUtkdVJWbDU2QjZHR1Y0VjAtbEdZZW44d00wM29FRVg0eUh2Y2pqa0VocTQ0TnFhY1V0S2h1cWVJS2JyS0JPNnJpV1JscjctV2puNy1aNENBRFpYNjZ4cmZRRHFodkdLTmhjVkdlbVIxU3pBR1hybXlISmdocUF2TTVncFRRUnFWZ0tVMmk1SnozNXZQQ04zV3Ytd2FkYjZyTkNQaEFBUU9GQXEzTzZiZ3A3aTMxR0h2Qk41R1BxdDJYNm5NX3lpcTBZQ0pfODh3Q0F4YWxiQ1JlLU9GU19neWhPR3BUeW13?oc=5",
+   "source": "데일리안",
+   "summary": "[격변 2026] 메모리가 지배한 1년…전자산업 수익지도 다시 썼다 데일리안",
+   "published": "2026-12-26T07:00:00+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "memory"
+   ],
+   "samsung": false,
+   "score": 7.54,
+   "feed": "D램·낸드"
+  },
+  {
+   "title": "日 제약사 8곳, 사이버 공격 공동 대응 '제약 ISAC' 설립…신약 기밀·의약품 공급망 지킨다",
+   "url": "https://www.etnews.com/20261226000012",
+   "source": "전자신문",
+   "summary": "일본 주요 제약사 8개사가 신약 후보물질 정보와 임상시험 데이터를 보호하고 의약품 공급망을 지키기 위해 사이버 공격에 공동 대응한다. 한 기업이 포착한 공격 징후를 다른 제약사에 즉시 알려 유사 피해를 막고 생산설비 특성에 맞는 보안 지침 마련도 추진한다. 일본 주가이제약은 다이이찌산쿄·아스텔라스제약·오츠카제약·오노약품공업·시오노기제약·스미토모파마·다나베파마와 새해 2월 사단법인 '제약 정보",
+   "published": "2026-12-26T09:31:05+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 5.96,
+   "feed": "전자신문"
+  },
+  {
+   "title": "두쫀쿠부터 과일모찌까지…유통가 강타한 올해 SNS 인기 디저트",
+   "url": "https://www.etnews.com/20261226000011",
+   "source": "전자신문",
+   "summary": "올해 국내 편의점과 제과·식음료(F&B) 업체들이 사회관계망서비스(SNS)에서 인기를 끈 디저트를 잇따라 신메뉴로 내놨다. 26일 업계에 따르면 연초에는 두바이쫀득쿠키(두쫀쿠)를 응용한 상품이 쏟아졌다. 파리바게뜨는 1월 '두쫀타르트'를 출시해 전국 매장으로 판매 범위를 넓혔다. 스타벅스는 1월 30일 '두바이 쫀득롤'을 6개 매장에서 한정 판매했다. 투썸플레이스는 '두초생 미니'를 선보였다",
+   "published": "2026-12-26T09:09:44+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 5.9,
+   "feed": "전자신문"
+  },
+  {
+   "title": "배민, 퀵커머스 카테고리 화장품·패션까지 확대…성장폭↑",
+   "url": "https://www.etnews.com/20261226000009",
+   "source": "전자신문",
+   "summary": "우아한형제들이 운영하는 배달의민족(배민)이 퀵커머스(즉시배송)를 새 성장 축으로 삼아 배송 품목을 음식에서 장보기·화장품·패션 등으로 확대하고 있다. 26일 업계에 따르면 배민은 화장품을 직접 매입해 30분∼1시간 안에 배송하는 'B뷰티'를 운영하고 있다. 지난달 서울 신촌·신림·압구정 등 일부 지역에서 서비스를 시작했다. 지난 23일부터는 지방 일부 대도시로 대상 지역을 넓혔다. B뷰티는 ",
+   "published": "2026-12-26T09:05:41+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 5.89,
+   "feed": "전자신문"
+  },
+  {
+   "title": "국수처럼 생긴 ‘먹는’ 배터리 나왔다",
+   "url": "https://zdnet.co.kr/view/?no=20261226071047",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]중국 연구진이 국수처럼 가늘고 긴 형태의 먹을 수 있는 배터리를 개발해 주목받고 있다.과학매체 인터레스팅엔지니어링은 중국 푸단대학교 연구진이 기존의 부피가 큰 배터리를 대체해 심장박동기나 위 자극기 등 체내 이식형 의료기기에 전력을 공급할 수 있는 먹을 수 있는 배터리를 개발했다고 최근 보도했다. 해당 연구 결과는 국제학술지 '사이언스'에 게재됐다.체내 이식형 의료기기는 오랫동",
+   "published": "2026-12-26T08:57:29+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "equip",
+    "market"
+   ],
+   "samsung": false,
+   "score": 5.87,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "'불곰'과도 전쟁 벌이는 러시아…사냥꾼들 우크라로 떠난 탓?",
+   "url": "https://www.etnews.com/20261226000007",
+   "source": "전자신문",
+   "summary": "우크라이나 전쟁으로 많은 사냥꾼이 전선에 투입되면서 러시아에서 불곰 습격이 잇따르고 있다. 먹이 부족과 기후변화, 사냥 인구 감소 등이 맞물리면서 불곰이 민가와 도심까지 내려오는 사례가 늘고 있다. 25일(현지시간) 영국 일간 가디언에 따르면 러시아에서는 올해 봄부터 불곰의 공격으로 35명이 숨졌다. 이는 예년 연간 사망자 수의 두 배 이상에 달하는 규모다. 인구 약 1만5000명의 시베리아",
+   "published": "2026-12-26T08:39:39+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 5.82,
+   "feed": "전자신문"
+  },
+  {
+   "title": "[AI 선정 2026 해외 10대 뉴스] '미중 패권 경쟁' 부터 '앤트로픽 역대급 IPO'까지",
+   "url": "https://www.etnews.com/20261225000158",
+   "source": "전자신문",
+   "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 해외 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해는 세계적으로 AI가 기술 경쟁에서 자본시장·안보·지정학의 핵심 변수로 올라선 해였다고 평가했다. 2027년은 AI가 시장에서 성과로 검증받는 해가 될 가능성이 클 것으로 내다봤다. ◆미국·이스라엘의 이",
+   "published": "2026-12-26T08:00:00+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 5.71,
+   "feed": "전자신문"
+  },
+  {
+   "title": "호텔도 K뷰티 모신다…숙박 상품 차별화 나선 특급호텔",
+   "url": "https://www.etnews.com/20261223000382",
+   "source": "전자신문",
+   "summary": "호텔업계가 K뷰티를 새로운 고객 유치 수단으로 삼고 브랜드 협업을 확대하고 있다. 화장품을 객실에 비치하는 단순 제휴를 넘어 스파·미식·쇼핑을 결합한 체험형 숙박 상품으로 진화하는 모습이다. 방한 외국인 관광객이 역대 최대 규모로 늘면서 K뷰티 브랜드 선점을 위한 협업 경쟁에도 나섰다. 26일 업계에 따르면 호텔업계는 올해 K뷰티 인기를 겨냥한 협업 상품을 잇달아 선보인 데 이어 내년 신규 ",
+   "published": "2026-12-26T06:00:00+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 5.37,
+   "feed": "전자신문"
+  },
+  {
+   "title": "200㎞ 밖에서 로봇으로 뇌혈전 제거…'골든타임' 지키는 원격 로봇",
+   "url": "https://www.etnews.com/20261223000366",
+   "source": "전자신문",
+   "summary": "올 3월 파나마에서 왼쪽 중대뇌동맥이 막힌 60대 남성에게 약 200㎞ 떨어진 산티아고에 위치한 병원에서 원격 로봇을 이용해 뇌혈전을 제거하는 시도가 세계적으로 높은 관심을 받았다. 전문의가 부족한 지역에서 환자를 다른 병원으로 옮기지 않고도 치료할 수 있는 가능성을 보인 사례인 만큼 원격 의료 로봇의 향후 가능성에 이목이 집중된다. 에두아르도 폰세카 엑스캐스 로보틱스 대표는 최근 본지와 서",
+   "published": "2026-12-26T06:00:00+09:00",
+   "date": "2026-12-26",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 5.37,
+   "feed": "전자신문"
+  },
+  {
+   "title": "대마불사 반도체 전망(삼성전자/SK하이닉스)",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOWVMUEhPVmREaVdIcTlCbnVMYTRVbzVGWVhrUTdYVWRxcWpMeXlpWnBLcGlqTEFvY2NlSFdVSkZ5N3JUZElOUTVQUU1XUFhFVGRScE1MTWhHdm5wRGFMSGZZQ1hCV3ZDWHMtQzhacUdqS09hb25xQkE4WS1lNWFJSEFR?oc=5",
+   "source": "네이버 프리미엄콘텐츠",
+   "summary": "대마불사 반도체 전망(삼성전자/SK하이닉스) 네이버 프리미엄콘텐츠",
+   "published": "2026-12-25T16:03:00+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "memory",
+    "market"
+   ],
+   "samsung": true,
+   "score": 11.05,
+   "feed": "삼성 파운드리"
+  },
+  {
+   "title": "\"삼성전자, 새해 HBM 매출 1위\"",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1TZ0lPQTlKazVUazRWTEtiY1BGcENBTWliRldVM2FTV2lNclRQekE0ODN6Z2R0akZZUUNneU83NVk0UmlUOF9mZDc0aFZLUVZjbU55TWZ3?oc=5",
+   "source": "지디넷코리아",
+   "summary": "\"삼성전자, 새해 HBM 매출 1위\" 지디넷코리아",
+   "published": "2026-12-25T18:15:03+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "memory"
+   ],
+   "samsung": true,
+   "score": 9.41,
+   "feed": "HBM"
+  },
+  {
+   "title": "[반도체 세계 리더] 고이케 아쓰요시, 40나노 일본을 2나노로 직행시키는 도박 (9)",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GV0JKTDRzdnVNVE55czFsZ2VOc3NnUTNweER2N1Brdk5TUnhlX1F2YVJzMkZuOUd5aGFkdTZVSWxJZ2k4dDE5ZU1senQ5QmNUbEx6Qjh1eUloamMtU2dIeVUzSExubi1JNm9OOA?oc=5",
+   "source": "센머니",
+   "summary": "[반도체 세계 리더] 고이케 아쓰요시, 40나노 일본을 2나노로 직행시키는 도박 (9) 센머니",
+   "published": "2026-12-25T23:17:00+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 9.25,
+   "feed": "TSMC"
+  },
   {
    "title": "[리더십] 반성문으로 시작한 전영현 부회장…삼성 반도체 신화 주역으로",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oOGxVVXdPTklZZ0EyLWNQcnJPeDBvZ2ExRDB6aGRmdU0xUmxzcGNQQm1YMF8tWFJvNzQwbEhxOGJhOUhzQVhVbVdDWEtkRjk2Q2dJcjdjcTk1OWRrcXN4S3VwcFgzZzIwY3o2X2NRdDFoQlMt?oc=5",
@@ -150,22 +390,204 @@
     "market"
    ],
    "samsung": true,
-   "score": 11.5,
+   "score": 8.0,
    "feed": "삼성 파운드리"
   },
   {
-   "title": "Karl-Anthony Towns Agrees to Four-Year, $220 Million Extension With Knicks",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oMTlnMnYxNUd0M1gtR2I3TVo3bGlpVk5lWnZqS0pnRFA1LTg0b0xFalhQd0NGYVlwdmpkN3VaTDRnRXFnTTdvVWJ2aXl2Y1NQb2hYQWVJa1daMnZCanpReXRn?oc=5",
-   "source": "재경일보",
-   "summary": "Karl-Anthony Towns Agrees to Four-Year, $220 Million Extension With Knicks 재경일보",
-   "published": "2026-12-25T09:00:53+09:00",
+   "title": "Samsung Exynos 2700 Reportedly Beats Qualcomm’s Next-Gen Chips in CPU and GPU Tests",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmxJQW02VTJQSVdRWXV4UEx3Z2NHTVV2UDJIRXNCOEhsSjBzdklsMGplVlNWR3N1WlBpV19obGJEajBqMDYtSEtXakhoc08wSkFTZ1Nuc2F0MlVMbUVkY0p4OXhRVzVnNXE0cmxYb1F6R2NPSmV3OXUyVGVFQlRSaXNla1lVdl9BbFl4c2NWVGpkUnBKX3BETWo2XzVpZ1FESFE4bGtDVU5mRjFM?oc=5",
+   "source": "TechJuice",
+   "summary": "Samsung Exynos 2700 Reportedly Beats Qualcomm’s Next-Gen Chips in CPU and GPU Tests TechJuice",
+   "published": "2026-12-25T02:32:30+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": true,
+   "score": 8.0,
+   "feed": "Foundry EN"
+  },
+  {
+   "title": "TSMC, 2027년 첨단 공정 파운드리 가격 5%~10% 인상 계획",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLWlZRmFrbUZwRWlubVU2QkF3cHhNUTVwM2kyQkU0cVVTZEFUeThjTzVfT0ZfTjBIV0FYazJNMHBnU2ROT2NLamkzSVFKLXVSWng5ZTFMOTh0Vk12VHhDVUtZM21lNHU2a2RTajJQYXJmZlF2ZlBkektIdVNGWUQ4c0E1MVlMQm1kdkRKY09lUUVtbWo1NG05NldDeGZWM2xQRVJwT2w0ZFZDWDlYTE5QWnd6bkpWTDZ1?oc=5",
+   "source": "TradingKey",
+   "summary": "TSMC, 2027년 첨단 공정 파운드리 가격 5%~10% 인상 계획 TradingKey",
+   "published": "2026-12-25T01:26:00+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 7.0,
+   "feed": "TSMC"
+  },
+  {
+   "title": "AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다",
+   "url": "https://www.etnews.com/20261225000020",
+   "source": "전자신문",
+   "summary": "삼성전자가 반도체 호황으로 확보한 막대한 현금을 금융시장에 투입하고 있다. 올해 1~9월 만기 1년 초과 장기금융상품 순취득액만 34조7200억원에 달했다. 국내 일반기업 전체의 공모 일반회사채 발행액을 웃도는 규모다. 단기금융상품까지 포함하면 금융상품 순취득액은 100조원에 육박한다. 반도체 사업에서 창출한 현금이 금융자산으로 이동하면서 연간 이자수익도 7조원을 넘어설 전망이다. 24일 한",
+   "published": "2026-12-25T15:00:00+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": true,
+   "score": 6.87,
+   "feed": "전자신문"
+  },
+  {
+   "title": "TSMC Reportedly Plans to Raise Advanced Process Foundry Prices by 5% to 10% in 2027",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQb0VrSDB2LWRGNUl4NGc3SmVwdk9wY0lYWlEtZ3JBN0c4eE9Xd0tmTGVZcFFYaDBUTEV3QjlNSVRiQTlGbmFMX2l4Z2dPMVNPVXNpLWQtc2ZZUFVGOXJwRHFCbGZQbWpEa01mSGdJUjNoVVdraWdBbV9IZFJpU2djTGpqWkIybktsLVY5QWZBX25iNGNOSzQ5VmpWSjV1U0h2VWp6cmhUdEdzNmd2eFRTU1N4NGNyY2tPUlBBeHI0R1Ztdw?oc=5",
+   "source": "HK MoneyClub",
+   "summary": "TSMC Reportedly Plans to Raise Advanced Process Foundry Prices by 5% to 10% in 2027 HK MoneyClub",
+   "published": "2026-12-25T22:01:08+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 6.04,
+   "feed": "Foundry EN"
+  },
+  {
+   "title": "삼성·LG, CES서 차세대 AI 가전·TV 뽐낸다",
+   "url": "https://zdnet.co.kr/view/?no=20261224170002",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]삼성전자와 LG전자가 새해 1월 6~9일(현지시간) 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 CES 2027에서 차세대 인공지능(AI) 가전과 디스플레이 신제품을 공개한다. 25일 업계에 따르면 삼성전자는 CES 개막 이틀 전인 다음달 4일 라스베이거스 윈 호텔에서 '더 퍼스트룩(The First Look)' 행사를 연다. 노태문 대표이사 사장이 발표자로 나서 ",
+   "published": "2026-12-25T09:00:01+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": true,
+   "score": 6.0,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "NHN이어 네이버클라우드까지...금융권 CSP 안전성평가 실효성 논란",
+   "url": "https://zdnet.co.kr/view/?no=20261225205751",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]국내 주요 클라우드 서비스 사업자(CSP)인 네이버클라우드에서 침해사고가 발생하면서 금융권이 의존하는 CSP 건전성·안전성 평가 체계의 실효성이 논란이 되고 있다. 사고는 공공기관용 영역에서 발생했지만, 금융회사의 수탁사 리스크 관리가 ‘서류상 분리’를 넘어 실제 관리·운영 계층 취약점까지 제때 포착할 수 있느냐가 쟁점이다.네이버클라우드는 지난 23일 공공기관용 클라우드의 관리",
+   "published": "2026-12-25T21:12:30+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": true,
+   "score": 5.91,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "TSMC Advanced Nodes Nearly Full as AI Demand Hits 97% - TechnoSports Media Group",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXpWbFdyUGlwUlpWNXlJbU1VU3I2VzVqMDVrM1dxbEN6Qzk4d2hwNHhLUHZGTjdfVWxQSkxBdy1zVENCdHFDZEJmYjhhb3FWM2FjbC1ncDUyWFlmc0dBLWFhN3F1REQtak51VDJ0dXV2cFFkdjZpWmo1X1pYbVhOc3hMWURqQnctcDNZbVhn?oc=5",
+   "source": "TechnoSports Media Group",
+   "summary": "TSMC Advanced Nodes Nearly Full as AI Demand Hits 97% TechnoSports Media Group",
+   "published": "2026-12-25T19:34:11+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 5.63,
+   "feed": "Foundry EN"
+  },
+  {
+   "title": "데스크인, 원격 데스크톱 솔루션 한국어 버전 출시",
+   "url": "https://zdnet.co.kr/view/?no=20261225121005",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]싱가포르, 2026년 12월 24일 /PRNewswire/ -- 전 세계 제품군에 걸쳐 3억 대 이상 기기에 설치된 원격 데스크톱 솔루션 데스크인(DeskIn)이 한국어 버전을 공식 출시했다. 싱가포르에 본사를 둔 줄러 테크놀로지(Zuler Technology)가 개발한 데스크인은 간편함, 고품질 스트리밍 및 경쟁력 있는 가격으로 알려져 있으며, AI와 크로스 디바이스 시대에 ",
+   "published": "2026-12-25T12:10:05+09:00",
    "date": "2026-12-25",
    "tags": [
     "market"
    ],
    "samsung": false,
-   "score": 7.84,
+   "score": 5.4,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "잇단 해킹에 지갑 연 기업들…사이버보험, 11개월 만에 작년 추월",
+   "url": "https://www.etnews.com/20261225000045",
+   "source": "전자신문",
+   "summary": "기업 사이버보험 시장이 잇단 보안 사고 속에 지난해 연간 규모를 조기 돌파했다. 데이터 복구 비용 등 자체 피해까지 보장하는 종합 상품 수요는 급증했지만, 정체된 의무보험의 가입 유인을 높여야 한다는 지적이다. 25일 보험업계에 따르면 올해 1~11월 5개 대형 손해보험사(삼성화재·현대해상·KB손보·DB손보·메리츠)의 사이버보험(개인형 제외) 원수보험료는 597억원으로 집계됐다. 지난해 연간",
+   "published": "2026-12-25T13:06:11+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": true,
+   "score": 4.56,
+   "feed": "전자신문"
+  },
+  {
+   "title": "희토류 광산 없는 韓 후공정에도 기회가 왔다···LS전선이 주목한 '광산 다음'",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE82aFdHNHYzNDQ3X0NqeXk5WDJqWTRJT29KcHNRMm41T1hNeVdIb3AyTmhueEg2N1FjeTF1SkZ6d0RqN1R1SmdPOWxjcU96bGFTczRzWDEwazB1eC1zR080YTdub2h1aEtmRVJrc25qOUVVZUXSAXdBVV95cUxNVUZiYnBSSTFoTkhSaERqdVI2TXdxWFpvc0hNQXJaeEZiaFZiMERLQ3ZFNmNBS252Uld5Y3pIenMzdFJYdnlCNkZLQTEtbnlheExNeEdLZ2paaHZFaHFwbnM4TGV2SXJhSXduanowQXA2RVIxMk4xUQ?oc=5",
+   "source": "여성경제신문",
+   "summary": "희토류 광산 없는 韓 후공정에도 기회가 왔다···LS전선이 주목한 '광산 다음' 여성경제신문",
+   "published": "2026-12-25T22:59:06+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 4.2,
+   "feed": "장비·소재"
+  },
+  {
+   "title": "TSMC to Capture 90% of Fourth-Quarter Foundry Growth - THE ELEC, Korea Electronics Industry Media",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05QUdaSDRmRC1oSG82UDFLeHg3SVBXT1FHd3gzeV9IX0g3eFdfRERmZVlWWk5idy1PTDRCZ2xEang2LVBXVUEtUmJ0MFdtZHV2dG92VXl5NEdvNHV6VmEzUE9mUm1yRGc?oc=5",
+   "source": "THE ELEC, Korea Electronics Industry Media",
+   "summary": "TSMC to Capture 90% of Fourth-Quarter Foundry Growth THE ELEC, Korea Electronics Industry Media",
+   "published": "2026-12-25T10:44:45+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 4.16,
    "feed": "Foundry EN"
+  },
+  {
+   "title": "“노로바이러스 주범? 굴은 억울합니다”…집단감염 69%가 '사람 간 전파'라는데",
+   "url": "https://www.etnews.com/20261225000135",
+   "source": "전자신문",
+   "summary": "겨울철 노로바이러스 감염증 환자가 증가하면서 국내 굴 산업에 긴장감이 고조되고 있다. 굴이 대표적인 감염원으로 인식되면서 제철을 맞은 굴 소비가 위축될 수 있다는 우려 때문이다. 하지만 실제 집단감염 사례를 분석한 결과, 주요 감염 경로는 굴 등 오염된 음식물이 아닌 사람 간 전파인 것으로 나타났다. 25일 수산업계에 따르면 경남 통영 굴 생산자들은 최근 서울 여의도 국회의사당 앞에서 굴 소",
+   "published": "2026-12-25T22:40:00+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 4.15,
+   "feed": "전자신문"
+  },
+  {
+   "title": "관세청 여행자 세관신고 웹 뚫렸다…86만명 개인정보 유출",
+   "url": "https://zdnet.co.kr/view/?no=20261225215652",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]관세청 여행자 휴대품 세관신고 웹이 해킹당해 약 86만명의 개인정보가 유출된 것으로 추정된다. 2021년 개설 이후 약 5년간 축적된 여행자 정보가 노출된 것으로, 이름·생년월일·여권번호 등 6개 항목이 유출된 것으로 파악됐다.관세청은 이같은 사고를 확인하고 대응에 나섰다고 25일 밝혔다.유출 추정 정보는 이름, 생년월일, 여권번호 앞 3자리, 일부 세관신고 내역, 동반 가족 ",
+   "published": "2026-12-25T22:07:55+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 4.06,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "이재용 회장, 천안·요코하마 잇는 ‘사각 패널 동맹’ 맺어 AI칩 새 판 짠다",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GQnpyXzhIcHQwaDdWcGlwaVRzYjhUVjVMS1RyQWoxdzZlUVN1Q1FNbURkMmE4cjBXRlVOVjl2SXNBa1V2NVY5cmlTWW9LRzJoeFotWkNrcXdydW5mLTBfWm1scGRycVV0bFlMaks2Vk55VkZ0b3lB?oc=5",
+   "source": "이코노미트리뷴",
+   "summary": "이재용 회장, 천안·요코하마 잇는 ‘사각 패널 동맹’ 맺어 AI칩 새 판 짠다 이코노미트리뷴",
+   "published": "2026-12-25T10:00:00+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 4.04,
+   "feed": "TSMC"
   },
   {
    "title": "화웨이 2027년 AI 칩 200만 개 목표…HBM 부족에 고객사에 자체 확보 요청",
@@ -178,8 +600,641 @@
     "memory"
    ],
    "samsung": false,
-   "score": 7.24,
+   "score": 4.0,
    "feed": "TSMC"
+  },
+  {
+   "title": "Karl-Anthony Towns Agrees to Four-Year, $220 Million Extension With Knicks",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oMTlnMnYxNUd0M1gtR2I3TVo3bGlpVk5lWnZqS0pnRFA1LTg0b0xFalhQd0NGYVlwdmpkN3VaTDRnRXFnTTdvVWJ2aXl2Y1NQb2hYQWVJa1daMnZCanpReXRn?oc=5",
+   "source": "재경일보",
+   "summary": "Karl-Anthony Towns Agrees to Four-Year, $220 Million Extension With Knicks 재경일보",
+   "published": "2026-12-25T09:00:53+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 4.0,
+   "feed": "Foundry EN"
+  },
+  {
+   "title": "5000 주저앉은 코스피 어쩌나…108조 날린 '큰손' 국민연금 '한도축소' 결단 내렸다",
+   "url": "https://www.etnews.com/20261225000155",
+   "source": "전자신문",
+   "summary": "국민연금이 국내주식 투자 허용범위를 축소한다. 올해 상반기 증시 상승에 대응하기 위해 한시적으로 확대했던 전략적 자산배분(SAA) 허용범위를 조정하면서 국내주식 투자 상한이 기존 28.8%에서 26.8%로 낮아진다. 국내주식 목표 비중은 20.8%로 유지하지만, 주가 상승에 따라 추가로 보유할 수 있는 여력은 줄어들게 됐다. 25일 보건복지부에 따르면 국민연금 기금운용위원회는 전날 올해 제9",
+   "published": "2026-12-25T21:26:55+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 3.95,
+   "feed": "전자신문"
+  },
+  {
+   "title": "네이버클라우드, 일부 고객사 관리자 연락처 유출…전 고객 긴급 보안 조치",
+   "url": "https://zdnet.co.kr/view/?no=20261225210458",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]네이버클라우드의 공공기관용 클라우드 서비스에서 외부 공격으로 고객사 관리자 연락처가 유출됐다. 이에 네이버클라우드는 민간·금융을 포함한 전체 클라우드 고객을 대상으로 긴급 보안 조치에 나섰다.25일 네이버클라우드는 지난 22일 공공기관용 클라우드의 관리형 쿠버네티스 서비스(NKS)에서 외부 공격자의 비정상적인 접근 시도를 포착해 개인정보보호위원회와 한국인터넷진흥원(KISA) 등",
+   "published": "2026-12-25T21:12:23+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 3.91,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "이병태 교수 “중국발 2차 충격, 답은 보호가 아니라 자유다”… 규제 혁파와 서비스산업 고도화 촉구",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4YlgyRnJVWTlnd0RidktmVmE3b1FPR3lFS05pdlF6MVNmbEJYMjJ2TmRadlhXTTJPMEhtY0RkelkybjZpSW5pOVRMd1FHNzJiUDJQb3lNTVRPa3llT1p6blYxS0xiYkhzMGtZ?oc=5",
+   "source": "독립신문",
+   "summary": "이병태 교수 “중국발 2차 충격, 답은 보호가 아니라 자유다”… 규제 혁파와 서비스산업 고도화 촉구 독립신문",
+   "published": "2026-12-25T20:43:18+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 3.83,
+   "feed": "산업·정책"
+  },
+  {
+   "title": "\"사람 상담원 연결해 주세요\"…美 캘리포니아, AI 고객센터에 제동",
+   "url": "https://zdnet.co.kr/view/?no=20261225143351",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]기업들이 인공지능(AI)을 활용해 고객 상담을 자동화하는 가운데 미국 캘리포니아주가 소비자의 상담원 연결 권리를 법으로 보장한다. AI 챗봇과의 반복적인 대화에도 문제를 해결하지 못하는 소비자들의 불편을 줄이기 위한 조치다.24일(현지시간) 미국 경제매체 더스트리트에 따르면 캘리포니아주는 내년 1월1일부터 '인간 상담 서비스 권리법(AB 1609)'을 시행한다.이에 따라 기업은",
+   "published": "2026-12-25T18:51:14+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 3.52,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "[2회 직스캐드 AX 경진대회] 최연우 학생 \"도전하길 잘했다는 생각 들어\"",
+   "url": "https://zdnet.co.kr/view/?no=20261225174544",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]AI 설계 소프트웨어 전문기업 직스테크놀로지가 전국 고등학생과 대학생을 대상으로 실시한 ‘제2회 ZYXCAD AX 경진대회-Design Your Dreams with ZYX’ 행사에서 설계부문 대상은 울산대학교 기계공학과 3학년 최연우 학생과 박상민 학생이 받았다.‘2035년 미래’를 주제로 열린 이번 행사는 설계와 영상 두 부문으로 나눠 진행했다. 설계 부문은 53팀 93명이",
+   "published": "2026-12-25T17:45:44+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 3.33,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "[2회 직스캐드 AX 경진대회] 박이정 학생 \"기계설계 이해 넓히고 큰 성취감\"",
+   "url": "https://zdnet.co.kr/view/?no=20261225172700",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]AI 설계 소프트웨어 전문기업 직스테크놀로지가 전국 고등학생과 대학생을 대상으로 실시한 ‘제2회 ZYXCAD AX 경진대회-Design Your Dreams with ZYX’ 행사에서 영예의 특별 대상은 성균관대 기계공학부 3학년 박이정 학생이 차지했다.‘2035년 미래’를 주제로 열린 이번 행사는 설계와 영상 두 부문으로 나눠 진행했다. 설계 부문은 53팀 93명이, 영상 부",
+   "published": "2026-12-25T17:27:00+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 3.28,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "“신입 연봉 1억은 우습게 벌고 잘 풀리면 9억”…근데도 왜? 사람 못 구해 난리난 '이 직업'",
+   "url": "https://www.etnews.com/20261225000058",
+   "source": "전자신문",
+   "summary": "미국 항공사 조종사들이 연봉 상승세를 타고 있다. 숙련된 대형 항공사 기장의 연봉이 70만 달러(약 9억3600만원)를 넘어서면서 의료·금융·기술 분야의 고소득 전문직을 웃도는 수준에 이르렀다. 은퇴하는 조종사는 늘어나는 반면 항공 여행 수요가 확대되면서 항공업계의 인력 확보 경쟁이 임금 상승으로 이어지고 있다는 분석이다. 22일(현지시간) 뉴욕포스트에 따르면 미국 주요 항공사 조종사들은 경",
+   "published": "2026-12-25T16:18:46+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 3.09,
+   "feed": "전자신문"
+  },
+  {
+   "title": "韓인플루언서, 풀코스 완주했다더니…대만서 내년 마라톤 출전 금지 당했다",
+   "url": "https://www.etnews.com/20261225000057",
+   "source": "전자신문",
+   "summary": "한국인 피트니스 인플루언서가 대만 타이베이 마라톤에서 하프코스를 달린 뒤 풀코스를 완주한 것처럼 기록을 인증해 논란이 일었다. 대회 측은 해당 기록을 취소하고 내년 대회 출전도 금지했다. 24일(현지시간) 대만 연합보와 이티투데이 등 현지 언론에 따르면 인스타그램 팔로워 약 1만2000명을 보유한 한국인 인플루언서 A씨는 지난 20일 열린 '2026 타이베이 마라톤'에 풀코스 참가자로 등록했",
+   "published": "2026-12-25T15:43:59+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 3.0,
+   "feed": "전자신문"
+  },
+  {
+   "title": "코르티스 '레드레드', 팀 최단 '1억 뷰' 돌파",
+   "url": "https://www.etnews.com/20261225000054",
+   "source": "전자신문",
+   "summary": "그룹 코르티스(CORTIS)가 'REDRED'로 팀 통산 두 번째 1억 뷰 뮤직비디오를 배출했다. 코르티스(마틴, 제임스, 주훈, 성현, 건호)의 두 번째 미니앨범 타이틀곡 'REDRED' 뮤직비디오는 25일 오전 3시경 유튜브 조",
+   "published": "2026-12-25T15:06:25+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.89,
+   "feed": "전자신문"
+  },
+  {
+   "title": "성탄절 새벽 소아과, 북새통…독감 유행 여파",
+   "url": "https://www.etnews.com/20261225000049",
+   "source": "전자신문",
+   "summary": "크리스마스이브인 24일 밤부터 25일 새벽 사이 서울 지역 야간·24시간 소아과에 아픈 아이를 동반한 보호자들의 발길이 이어졌다. 공휴일에도 24시간 진료하는 서울 내 의료기관이 응급센터 3곳을 포함해 11곳 정도에 그치면서 대기 시간이 길어졌다. 25일 오전 5시 15분께 서울 성북구의 한 24시간 소아과 대기실에는 마스크를 쓴 아이들과 보호자들이 차례를 기다렸으며, 간호사들은 밤샘 근무를",
+   "published": "2026-12-25T14:48:26+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.84,
+   "feed": "전자신문"
+  },
+  {
+   "title": "채소 많이 먹으면 혈압 낮아지는 이유 찾았다",
+   "url": "https://zdnet.co.kr/view/?no=20261225120836",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]채소와 과일 등에 풍부한 식이섬유가 혈압을 낮추는 데 도움이 되는 이유를 과학자들이 찾아냈다. 장내 세균이 식이섬유를 분해하는 과정에서 대장 내부의 산성도가 높아지고, 이를 감지한 면역세포가 혈압을 높이는 염증 반응을 억제한다는 것이다.과학 전문매체 사이언스데일리는 24일(현지시간) 호주 모나시대와 빅토리아 심장연구소 공동 연구진이 식이섬유와 혈압 조절을 연결하는 생물학적 원리",
+   "published": "2026-12-25T14:00:02+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.71,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "美 전쟁부, 공세적 사이버 작전 확대…민간기업 참여 늘린다",
+   "url": "https://www.etnews.com/20261225000046",
+   "source": "전자신문",
+   "summary": "미국 전쟁부(국방부)가 민간기업에 군사 사이버 작전을 발주하는 새로운 조달체계 도입을 추진한다. 군에 보안 기술과 전문인력을 공급하던 민간기업의 역할을 적대 세력의 사이버 활동을 무력화하는 공세적 작전 수행까지 확대한다. 미 전쟁부는 24일(현지시간) 이 같은 내용을 담은 '2026 사이버 전략' 비기밀 요약본을 공개했다. 이는 2023년 9월 이후 약 3년 만의 전략 개편이다. 핵심은 민간",
+   "published": "2026-12-25T13:40:51+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.65,
+   "feed": "전자신문"
+  },
+  {
+   "title": "이 대통령 “국민이 국정의 나침반…성과로 보답할 것”",
+   "url": "https://www.etnews.com/20261225000043",
+   "source": "전자신문",
+   "summary": "이재명 대통령은 성탄절인 25일 “국민의 목소리에 귀 기울이고 소외된 이들의 삶을 보듬으며 모두가 사랑과 평화로 충만할 수 있는 세상을 만드는 것은 정치의 책임”이라고 밝혔다. 이 대통령은 이날 엑스(X·옛 트위터)를 통해 “모든 국민이 평화롭고 안전한 일상을 누리고, 오늘보다 더 나은 내일을 꿈꾸며 지낼 수 있는 나라를 만들기 위해 매 순간 더욱 치열하게 국정에 임하겠다”고 말했다. 이어 ",
+   "published": "2026-12-25T13:01:04+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.54,
+   "feed": "전자신문"
+  },
+  {
+   "title": "크리스마스 연휴 뭐 할까…스팀서 할인하는 국산 게임 5선",
+   "url": "https://zdnet.co.kr/view/?no=20261225122320",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]밸브가 크리스마스 연휴를 맞아 글로벌 PC 게임 유통 플랫폼 스팀에서 겨울 할인 행사를 진행한다.새해 1월 5일(한국시간)까지 진행하는 이번 행사에는 국내 주요 게임사도 참여한다. 올해 글로벌 누적 판매량 700만장을 돌파한 '붉은사막'을 비롯해 국내 게임사 대표작을 최대 50% 할인된 가격에 구매할 수 있다.오픈월드 액션부터 고난도 액션 RPG, 해양 탐험과 식당 경영을 결합",
+   "published": "2026-12-25T13:00:01+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "equip"
+   ],
+   "samsung": false,
+   "score": 2.54,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "4대 금융지주 연말 조직개편…포용금융·AI 보안 강화",
+   "url": "https://www.etnews.com/20261225000042",
+   "source": "전자신문",
+   "summary": "KB·신한·하나·우리 등 4대 금융지주가 연말 조직개편에서 포용금융과 인공지능(AI) 보안 체계를 강화하고 있다. 25일 금융권에 따르면 KB·우리금융은 포용금융 최고책임자를 지정·선임했고, 하나금융은 전담 본부를 확대했다. 정부의 생산적·포용적 금융 확대 기조와 금융당국의 포용금융 실적 종합평가 체계 도입이 배경이다. KB금융은 지주와 은행에 최고포용금융책임자(CIFO)를 각각 지정했다. ",
+   "published": "2026-12-25T12:46:10+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.5,
+   "feed": "전자신문"
+  },
+  {
+   "title": "SOOP, 16회 스트리머 시상식 연다…창작자 성장 돕고 콘텐츠 경쟁력↑",
+   "url": "https://zdnet.co.kr/view/?no=20261225121711",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]라이브 스트리밍 플랫폼 경쟁력은 스트리머가 어떤 콘텐츠를 만들고 얼마나 많은 이용자를 끌어들이느냐에 달려 있다. 플랫폼 사업자 입장에서는 스트리머의 지속적인 활동을 지원하고 새로운 콘텐츠 제작을 유도하는 것이 중요한 이유다. SOOP이 16년째 스트리머 시상식을 이어오는 배경도 여기에 있다.SOOP은 오는 26일 서울 상암 SOOP 콜로세움에서 '2026 SOOP 스트리머 대상",
+   "published": "2026-12-25T12:34:45+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.47,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
+   "url": "https://zdnet.co.kr/view/?no=20261225114854",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]도널드 트럼프 미국 대통령이 최근 미 상·하원을 통과한 수출통제 강화 법안 발효를 위해 조만간 서명할 것이라고 밝혔다. 단, 수출을 허용할 반도체 종류는 대통령 재량권으로 직접 결정할 전망이다.미국 상원과 하원은 각각 20일과 21일(현지시간) 중국의 AI 반도체 및 관련 제조장비 확보를 제한하는 '2026년 수출통제 현대화법'을 만장일치로 통과시켰다.법안에는 첨단 AI 반도체",
+   "published": "2026-12-25T12:32:27+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "equip",
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.46,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "韓 공무원이 만든 법령 검색·공문서 처리 도구, 챗GPT 공식 플러그인 등재",
+   "url": "https://zdnet.co.kr/view/?no=20261225114738",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]공무원이 개발한 법령 검색·공문서 처리 도구가 오픈AI의 챗GPT 공식 플러그인에 등재됐다. 별도 서버 연동 없이 챗GPT에서 국내 법령과 판례를 조회하고 공문서의 오류를 검토할 수 있게 됐다.기존에 필요했던 개발자 설정과 외부 서버 연동 절차도 사라졌다.25일 오픈AI에 따르면 류승인 서울 광진구청 인공지능(AI) 전문관이 개발한 국가법령정보 검색 도구 '법령 MCP(Kore",
+   "published": "2026-12-25T12:26:36+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.45,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\"",
+   "url": "https://zdnet.co.kr/view/?no=20261224223949",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]한국이 글로벌 산업 인공지능(AI) 시장을 선도할 무기는 이미 반도체 공장과 조선소에 있다는 진단이 나왔다.제이 앨러다이스 옥타브 최고제품책임자(CPO)는 최근 지디넷코리아와 인터뷰에서 산업 AI 시장에서는 모델 성능보다 제조 현장에서 수십 년간 축적한 데이터와 전문성이 더 중요한 경쟁력이 될 것으로 전망했다.앨러다이스 CPO는 \"한국은 탄탄하고 고도화된 산업 기반을 갖추고 있",
+   "published": "2026-12-25T12:24:31+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.44,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
+   "url": "https://zdnet.co.kr/view/?no=20261225113221",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]싱가포르 법무장관실(AGC)이 엔비디아 GPU의 중국 우회수출 의혹을 받고 있는 데이터센터 기업 '메가스피드 인터내셔널'을 오는 28일 형사 기소할 예정이다.24일(현지시간) 채널뉴스아시아(CNA) 등 싱가포르 언론에 따르면, 싱가포르 법무장관실은 싱가포르 경찰과 세관의 수사 결과를 토대로 28일 형사 기소를 진행할 예정이다.CNA는 \"메가스피드에 싱가포르의 '범죄수익 몰수법'",
+   "published": "2026-12-25T12:21:24+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.43,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "달러 7.9% 뛰며 4년 만 최대 상승 눈앞…유로 8.8% 하락·원화 7.8% 강세",
+   "url": "https://www.etnews.com/20261225000041",
+   "source": "전자신문",
+   "summary": "미국 연방준비제도(Fed·연준)의 추가 금리 인상 전망에 힘입어 달러화가 올해 강한 오름세를 보이고 있다. 주요 10개국(G10) 통화 대부분이 약세를 기록한 가운데 원화와 중국 위안화 등 일부 아시아 통화는 상승해 대비를 이뤘다. 달러지수(DXY)는 24일(현지시간) 종가 기준 올해 들어 7.9% 올랐다. DXY는 주요 6개국 통화 대비 달러 가치를 나타내는 지표로, 현재 수준에서 연말을 ",
+   "published": "2026-12-25T12:14:42+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.41,
+   "feed": "전자신문"
+  },
+  {
+   "title": "한국 AI안전연구소, 모델 42종 평가했지만…출시 전 점검 '0건'",
+   "url": "https://zdnet.co.kr/view/?no=20261225103413",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]한국전자통신연구원(ETRI) 부설 AI안전연구소(AISI)가 평가한 인공지능(AI) 모델 42종 가운데 출시 전에 점검한 사례는 없었던 것으로 나타났다. 평가 인력과 연산자원도 부족해 AI 출시 속도에 맞춘 안전성 검증 역량을 확보해야 한다는 지적이 나왔다.국회입법조사처가 지난 24일 발간한 'AI 출시 전 안전성 점검, 누가 무엇을 어떻게? \"AI안전연구소\" 역량 강화해야' ",
+   "published": "2026-12-25T12:14:09+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "equip"
+   ],
+   "samsung": false,
+   "score": 2.41,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "\"직장 송년회, 조직 몰입도 높인다\"...강요하면 역효과",
+   "url": "https://zdnet.co.kr/view/?no=20261224182349",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]직장 내 송년회와 사내 행사가 임직원 조직 몰입도를 높일 수 있지만, 참석을 사실상 강요하면 역효과를 낼 수 있다는 연구 결과가 나왔다. 미국 인사관리단체는 기업에 행사 참석을 자율에 맡기고 불참에 따른 불이익을 주지 말라고 권고했다.최근 학술지 '저널 오브 매니지먼트'에 게재된 연구에 따르면, 송년회 등 직장 내 행사에서 긍정적인 경험을 한 직원은 업무 참여도가 높아지는 것으",
+   "published": "2026-12-25T12:12:04+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.41,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "“보신각 가는 버스 어디쯤 왔나”…네이버지도·카카오맵 위에서 초 단위로 본다",
+   "url": "https://www.etnews.com/20261225000037",
+   "source": "전자신문",
+   "summary": "네이버와 카카오가 성탄절, 제야의 종 타종 행사 등 연말연시 서울 도심에 인파가 몰리는 시기를 맞아 시내버스의 실시간 위치를 지도 위에 띄운다. 25일 업계에 따르면 네이버와 카카오는 지난 24일부터 내년 1월 4일까지 각각 네이버지도와 카카오맵에서 서울 시내버스 실시간 위치 안내 서비스를 시범 운영한다. 이용자는 버스 도착 예정 시간과 함께 실제 도로 위를 달리는 버스의 위치와 이동 모습을",
+   "published": "2026-12-25T11:06:51+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.23,
+   "feed": "전자신문"
+  },
+  {
+   "title": "바지락탕은 '여탕' 알탕은 '남탕'…포차 메뉴판에, 재미있나? 지금이 어느 땐데",
+   "url": "https://www.etnews.com/20261225000034",
+   "source": "전자신문",
+   "summary": "한 포장마차의 음식 메뉴판이 성적 대상화 논란에 휩싸였다. 바지락탕에는 '여탕', 알탕에는 '남탕'이라는 표현을 덧붙인 사진이 온라인에 확산하면서다. 과거에는 유머로 소비되던 성적 은유가 오늘날에는 불쾌감을 유발하는 표현으로 받아들여지고 있다는 지적이 나온다. 24일 소셜미디어(SNS) 스레드에는 한 주점 벽면에 게시된 메뉴판 사진과 함께 부적절한 표현을 지적하는 글이 올라왔다. 공개된 메뉴",
+   "published": "2026-12-25T10:59:18+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.2,
+   "feed": "전자신문"
+  },
+  {
+   "title": "“국민 아니어도 1인당 40만원씩”…내년부터 전국민에 보너스 쏜다는 '이 나라'",
+   "url": "https://www.etnews.com/20261225000033",
+   "source": "전자신문",
+   "summary": "인공지능(AI) 산업 호황으로 재정 수입이 늘어난 대만이 전 국민에게 약 40만원의 현금을 지급한다. 첨단산업 성장으로 확보한 재정 여력을 가계에 환원해 소비를 촉진하고 경제 성장세를 이어가겠다는 전략이다. 총 지급 규모는 약 9조5000억원에 달한다. 24일 자유시보 등 대만 언론에 따르면 장둔한 대만 행정원 비서장은 내년 1월 26일부터 전 국민 대상 현금 지급을 시작한다고 밝혔다. 라이",
+   "published": "2026-12-25T10:59:06+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.2,
+   "feed": "전자신문"
+  },
+  {
+   "title": "에이티즈, 2027년 5월 '日 도쿄돔' 첫 입성",
+   "url": "https://www.etnews.com/20261225000032",
+   "source": "전자신문",
+   "summary": "그룹 에이티즈(ATEEZ)가 일본 도쿄돔 무대에 처음 오른다. 에이티즈는 지난 24일 월드투어 'ZERO TO ALL'의 일본 추가 공연을 2027년 5월 도쿄돔에서 연다고 알렸다. 당초 같은 해 2월 도쿄 요요기 국립경기장과",
+   "published": "2026-12-25T10:58:27+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.2,
+   "feed": "전자신문"
+  },
+  {
+   "title": "“아마존 CEO, 오픈AI 비판 영화 '아티피셜' 배급포기 지시”",
+   "url": "https://www.etnews.com/20261225000026",
+   "source": "전자신문",
+   "summary": "샘 올트먼 오픈AI 최고경영자(CEO)를 신랄하게 묘사한 영화 '아티피셜'을 두고 제작사 아마존이 이례적으로 배급을 포기하게 된 데는 최고경영자(CEO)의 지시가 있었던 것으로 드러났다. 24일(현지시간) 미국 일간 월스트리트저널(WSJ)에 따르면 앤디 재시 아마존 CEO는 '아티피셜'을 관람한 뒤 직접 마이크 홉킨스 아마존 MGM 스튜디오 총괄에게 배급 포기를 지시했다. 이후 홉킨스 총괄은",
+   "published": "2026-12-25T10:40:38+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.15,
+   "feed": "전자신문"
+  },
+  {
+   "title": "앤트로픽 상장 이후 최고가…스페이스X 시총 턱밑 추격",
+   "url": "https://www.etnews.com/20261225000025",
+   "source": "전자신문",
+   "summary": "앤트로픽이 나스닥100 지수 편입 직후의 급락을 딛고 상장 이후 최고가를 기록하며 스페이스X의 시가총액을 바짝 뒤쫓았다. 앤트로픽은 24일(현지시간) 뉴욕증시에서 전 거래일보다 2.7% 오른 157.05달러 마감해 종전 최고 종가(18일 155.07달러)를 넘어섰다. 장중에는 5.9% 오른 161.86달러까지 치솟았다. 현재 주가는 지난달 기업공개(IPO) 공모가 83달러보다 89.2% 높다",
+   "published": "2026-12-25T10:34:26+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.14,
+   "feed": "전자신문"
+  },
+  {
+   "title": "오픈AI, 첫 AI 기기 출시 채비…서울서도 마케팅 인력 채용",
+   "url": "https://www.etnews.com/20261225000023",
+   "source": "전자신문",
+   "summary": "오픈AI가 첫 인공지능(AI) 기기 출시를 앞두고 오프라인 판매망 구축을 이끌 인력과 한국 시장을 맡을 하드웨어 마케팅 담당자 채용에 나섰다. 24일(현지시간) 미국 경제매체 비즈니스 인사이더(BI)에 따르면 오픈AI는 샌프란시스코 본사에서 오프라인 소매시장의 유통 전략과 매장 전시를 담당할 '채널 리드'와 '비주얼 머천다이저' 채용 공고를 냈다. 보수는 각각 최대 42만3000달러(약 5억",
+   "published": "2026-12-25T10:30:04+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.12,
+   "feed": "전자신문"
+  },
+  {
+   "title": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”",
+   "url": "https://www.etnews.com/20261225000022",
+   "source": "전자신문",
+   "summary": "네덜란드 법원이 사생활 침해를 이유로 자국 내 메타의 인공지능(AI) 안경 판매를 즉각 중단할 것을 명령했다. AI안경을 악용한 이용자뿐만 아니라 개인정보 보호 장치를 충분히 갖추지 않은 기업에도 책임이 있다고 판단했다. 24일(현지시간) 로이터통신에 따르면 네덜란드 암스테르담 지방법원은 소비자·디지털 권리 단체가 제기한 소송에서 이같은 판결을 내렸다. 메타가 네덜란드 거주자들을 촬영한 영상",
+   "published": "2026-12-25T10:25:35+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.11,
+   "feed": "전자신문"
+  },
+  {
+   "title": "카카오게임즈, '도깨비의세계' 새해 로드맵 공개…1월 '일상초월' 업데이트 예고",
+   "url": "https://zdnet.co.kr/view/?no=20261224215137",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]카카오게임즈가 서비스하고 슈퍼캣이 개발한 MMORPG '도깨비의세계'가 새해 상반기 대규모 콘텐츠 확장과 플레이 부담 완화에 나선다.카카오게임즈는 지난 24일 공식 유튜브 채널을 통해 온라인 쇼케이스 '도깨비전'을 열고, 새해 1월부터 4월까지의 주요 업데이트 로드맵을 공개했다. 이날 방송에는 차명수 카카오게임즈 사업실장과 장수민 슈퍼캣 디렉터, 박성준 슈퍼캣 PD가 출연해 향",
+   "published": "2026-12-25T10:17:32+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.09,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "중앙일보, 새 경영진 구성 완료…이석준·허흥범 대표 선임",
+   "url": "https://www.etnews.com/20261225000021",
+   "source": "전자신문",
+   "summary": "워크아웃 종료를 앞둔 중앙일보가 새 경영진 구성을 마쳤다. 25일 중앙일보에 따르면 회사는 24일 이사회를 열고 이석준 CJ그룹 미디어경쟁력강화추진단장을 사업부문대표 겸 발행인으로, 허흥범 키다리스튜디오 대표를 경영기획부문대표 겸 인쇄인으로 각각 선임했다. 이 대표는 편집과 사업을 총괄하고, 허 대표는 모바일 서비스와 경영 지원 전반을 맡는다. 이 대표는 기획재정부 2차관과 국무조정실장을 지",
+   "published": "2026-12-25T10:04:35+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.05,
+   "feed": "전자신문"
+  },
+  {
+   "title": "“접속만 해도 선물”…게임업계, 크리스마스·연말 이벤트",
+   "url": "https://www.etnews.com/20261225000017",
+   "source": "전자신문",
+   "summary": "게임업계가 크리스마스와 연말을 맞아 대규모 이벤트에 나섰다. 넥슨, 넷마블, 엔씨(NC), 위메이드 등 주요 게임사의 수십 종의 타이틀에서 겨울 테마 콘텐츠와 접속·출석 보상을 쏟아냈다. 넥슨은 자사 게임 20종에서 이벤트를 연다. '메이플스토리'는 몬스터를 잡아 모은 장식으로 크리스마스 트리를 꾸미는 '크리스마스를 기다리며'를, FPS '서든어택'은 점프 콘텐츠 '산타의 선물'을 다시 선보",
+   "published": "2026-12-25T09:56:46+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.03,
+   "feed": "전자신문"
+  },
+  {
+   "title": "1만7000명 몰려오는데 내년 입주 '0'…세종 전셋값 상승률 전국 최고",
+   "url": "https://www.etnews.com/20261225000014",
+   "source": "전자신문",
+   "summary": "세종시 주택시장이 공급 부족과 대규모 인구 유입이라는 이중 압박에 직면했다. 아파트 전셋값은 전국에서 가장 가파르게 오르고 있지만 내년 민간 아파트 입주 물량은 전무하다. 여기에 공공기관과 중앙행정기관 71곳, 1만7000여 명의 이전까지 예정돼 있어 임대차시장의 수급 불균형이 장기화할 가능성이 커지고 있다. 뉴스1에 따르면 25일 한국부동산원이 발표한 12월 셋째 주(21일 기준) 세종시 ",
+   "published": "2026-12-25T09:38:13+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "전자신문"
+  },
+  {
+   "title": "월스트리트 출신 데이터 과학자의 도전…AI로 빅테크 뛰어넘었다",
+   "url": "https://zdnet.co.kr/view/?no=20261224183943",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]글로벌 인공지능(AI) 미래 예측 벤치마크 ‘포캐스트벤치’ 종합 리더보드에서 구글 딥마인드, 앤트로픽 등 빅테크를 앞지른 국내 금융 AI 스타트업이 있다. 바로 뉴로퓨전으로, 이들이 개발한 미래 예측 시스템 ‘세레핀 AI’가 포캐스트벤치 종합 리더보드에서 1위을 차지하며 기술력을 입증했다.이러한 기술력을 바탕으로 뉴로퓨전은 사건 예측 AI를 개발하는 것을 최종 목표로 삼았다. ",
+   "published": "2026-12-25T09:30:52+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "\"없어서 못 팔았다\"…2026년 대한민국 달군 과자들 뭐있나",
+   "url": "https://zdnet.co.kr/view/?no=20261224155042",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]올해 과자 시장에서는 황치즈 과자를 구하기 위해 정가의 몇 배를 지불하고, 자신의 이름이 적힌 칸쵸를 찾거나 서로 다른 맛의 꼬깔콘을 사기 위해 여러 편의점을 돌아다니는 소비자들이 등장했다. 제과업계가 익숙한 제품에 새로운 맛과 재미를 더하면서 품절 대란을 일으킨 제품도 잇따랐다.기존 인기 제품에 새로운 맛을 접목해 브랜드 인지도를 활용하는 한편, 소비자가 제품을 직접 찾아다니",
+   "published": "2026-12-25T09:21:54+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "레인보우로보틱스, 美 수출길 다시 열렸다…'RB-Y1' 조건부 승인 획득",
+   "url": "https://zdnet.co.kr/view/?no=20261225090134",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]레인보우로보틱스가 미국 정부의 외국산 첨단 로봇 규제에 대한 조건부 승인을 획득했다. 모바일 휴머노이드의 미국 매출 확대에 다시 속도가 붙을 전망이다.모바일 휴머노이드는 사람처럼 양팔을 갖춘 상체에 두 다리 대신 바퀴형 이동 플랫폼을 결합한 로봇이다.25일 미국 연방통신위원회(FCC)에 따르면 레인보우로보틱스의 모바일 휴머노이드 'RB-Y1'은 국가안보 위협 장비 목록인 '커버",
+   "published": "2026-12-25T09:06:39+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "equip",
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "AI가 바꾼 개발 생태계, 침체 벗어난 PC·콘솔 시장…K-게임 반등 기대",
+   "url": "https://zdnet.co.kr/view/?no=20261223161012",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스스로 일하는 'AI 에이전트'와 온디바이스 AI를 중심으로 비즈니스 모델을 재설계했다. 16개 분야별 올해 성과와 과제를 정리하고, 본격적인 A",
+   "published": "2026-12-25T09:04:37+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "해킹 쇼크 딛고 새해 'AI 금융' 원년맞는다",
+   "url": "https://zdnet.co.kr/view/?no=20261221101825",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스스로 일하는 'AI 에이전트'와 온디바이스 AI를 중심으로 비즈니스 모델을 재설계했다. 16개 분야별 올해 성과와 과제를 정리하고, 본격적인 A",
+   "published": "2026-12-25T08:58:42+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "equip",
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "AI가 SW 시장 잠식한다더니…오히려 성장 빨라졌다",
+   "url": "https://zdnet.co.kr/view/?no=20261224173233",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]인공지능(AI) 에이전트가 소프트웨어(SW) 시장을 잠식할 것이라는 우려와 달리 글로벌 SW 산업의 성장세는 오히려 빨라진 것으로 나타났다. AI 확산이 일부 SW 제품 수요를 위협하는 동시에 새로운 서비스와 수익 창출 기회로 이어지면서 산업 전반의 성장 구조도 달라지는 모습이다.25일 소프트웨어정책연구소(SPRi)가 발간한 '사스포칼립스 이후, 에이전틱 AI 기반 SW산업의 ",
+   "published": "2026-12-25T08:53:09+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "\"친구 데리고 데이트 나간다\"...달라지는 연애 풍속도",
+   "url": "https://zdnet.co.kr/view/?no=20261224181817",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]새해에는 친구와 함께 데이트하고 연애 상대에 대한 조언을 구하는 문화가 확산될 전망이다. 글로벌 데이팅 앱 틴더가 공개한 조사에 따르면 연애 과정에 친구가 깊숙이 관여하는 경향이 확인됐다.최근 틴더가 이달 미국·영국·캐나다·호주에서 연애 상대를 찾는 18~40세 싱글 4000명을 대상으로 진행한 조사 결과, 응답자 59%는 친구를 동반한 더블 데이트를, 63%는 연애 상대를 친",
+   "published": "2026-12-25T08:51:26+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "홀로 남은 아기 코끼리 울자…가족 모두 돌아왔다",
+   "url": "https://zdnet.co.kr/view/?no=20261224184017",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]어미를 잃고 홀로 남겨진 생후 4개월 된 아기 코끼리가 가족의 보살핌을 받는 모습이 관찰됐다. 자신의 새끼를 잃은 이모 코끼리가 조카 코끼리에게 대신 젖을 먹이는가 하면, 무리에서 뒤처진 아기 코끼리가 울음소리를 내자 가족들이 다시 돌아와 데려가기도 했다.23일(현지시간) 과학전문매체 사이언스데일리에 따르면 미국 콜로라도주립대 조지 위트마이어 교수와 코끼리 보호단체 '세이브 더",
+   "published": "2026-12-25T08:45:54+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "ZDNet Korea"
+  },
+  {
+   "title": "평일엔 전기차, 주말엔 하이브리드...새해 PHEV 뭐 살까",
+   "url": "https://zdnet.co.kr/view/?no=20261224133937",
+   "source": "ZDNet Korea",
+   "summary": "[지디넷코리아]새해 국내 자동차 시장에서 플러그인하이브리드(PHEV) 차량을 둘러싼 경쟁이 한층 치열해질 전망이다. 그동안 고가 수입차 중심이었던 시장에 3000만원대 중국산 차량부터 4000만원대 국산 스포츠유틸리티차(SUV)까지 가세하면서 소비자 선택지가 넓어졌다.특히 최근에는 전기로만 100㎞ 이상 달릴 수 있는 PHEV도 등장했다. 평일 출퇴근은 전기차처럼 이용하고 주말 장거리 여행에",
+   "published": "2026-12-25T08:39:05+09:00",
+   "date": "2026-12-25",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "ZDNet Korea"
   },
   {
    "title": "해외여행은 1번지는 일본, 로밍 데이터는 프랑스서 펑펑",
@@ -192,232 +1247,7 @@
     "market"
    ],
    "samsung": false,
-   "score": 5.71,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "[AI 선정 2026 국내 10대 뉴스]'수출 1조달러'·'AI發 해킹' 등",
-   "url": "https://www.etnews.com/20261224000254",
-   "source": "전자신문",
-   "summary": "〈편집자주〉챗GPT·제미나이·클로드 3개 주요 생성형 인공지능(AI) 서비스가 전자신문 관점에서 선정한 올해 국내 10대 뉴스 가운데 공통적으로 꼽은 내용을 정리했다. 이들 AI 서비스는 올해 AI가 기술적 가능성을 넘어 국가 경제와 산업 경쟁력을 좌우하는 핵심 변수로 자리 잡았고, 다가오는 2027년은 AI를 실제 산업 생산성과 새로운 시장으로 연결하는 해가 될 가능성이 크다고 분석했다. ",
-   "published": "2026-12-25T08:00:00+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.67,
-   "feed": "전자신문"
-  },
-  {
-   "title": "춤추던 중국 휴머노이드, 자동차 부품 공장에 취직했다",
-   "url": "https://zdnet.co.kr/view/?no=20261225072636",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]화려한 춤과 무술 시범으로 세계적인 주목을 받은 중국 휴머노이드 로봇 기업 유니트리가 자동차 부품 생산 현장에 로봇을 투입했다.24일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)에 따르면 유니트리는 양팔 휴머노이드 로봇 ‘G1-D’를 중국 자동차 부품업체 생산라인에 배치했다.유니트리 휴머노이드가 배치된 공장은 승용차 시트와 머리받침대, 팔걸이 등을 생산하는 업체로 회사명은 ",
-   "published": "2026-12-25T08:00:02+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "equip",
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.67,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "현대차그룹, 올해 美 판매 190만대 첫 돌파 전망…4년 연속 최다 경신",
-   "url": "https://www.etnews.com/20261225000011",
-   "source": "전자신문",
-   "summary": "현대차그룹(현대차·기아·제네시스)이 올해 미국 신차 시장의 역성장 속에서도 1986년 현지 진출 이후 처음으로 연간 판매 190만대를 돌파할 전망이다. 신형 하이브리드차 판매 호조로 4년 연속 최다 판매를 경신하며 미국 3위 포드와의 격차도 크게 좁힐 것으로 관측됐다. 25일 미국 시장조사업체 콕스 오토모티브와 오토블로그에 따르면 현대차그룹의 올해 미국 신차 판매량은 지난해(183만6167대",
-   "published": "2026-12-25T07:52:15+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.65,
-   "feed": "전자신문"
-  },
-  {
-   "title": "\"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지",
-   "url": "https://zdnet.co.kr/view/?no=20261225072141",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]일반 안경과 구분하기 어렵고 상대방이 촬영 사실을 알아채기도 쉽지 않다는 이유로 네덜란드에서 메타의 AI 스마트글래스 판매가 금지됐다.24일(현지시간) 엔가젯에 따르면 네덜란드 암스테르담 지방법원은 메타의 스마트안경이 광범위한 불법 촬영을 가능하게 해 사생활에 심각한 위협을 초래한다며 자국 내 판매를 즉각 중단하라는 가처분 결정을 내렸다. 네덜란드 거주자가 촬영된 영상의 처리와",
-   "published": "2026-12-25T07:45:01+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.63,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "유럽 전기차 연간 판매량, 사상 첫 300만대 돌파",
-   "url": "https://www.etnews.com/20261225000010",
-   "source": "전자신문",
-   "summary": "유럽 전기차 시장이 올해 연간 기준 처음으로 300만대 고지를 넘어섰다. 25일 유럽자동차공업협회(ACEA)에 따르면 올해 1~11월 유럽 전기차 판매량은 328만9575대로 집계됐다. 전년 동기(227만6430대) 대비 44.5% 급증한 수치다. 유럽 전기차 연간 판매량은 2023년 201만8885대로 처음 200만대를 돌파했으나 2024년 199만3102대로 소폭 감소했고, 지난해 258",
-   "published": "2026-12-25T07:43:07+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.62,
-   "feed": "전자신문"
-  },
-  {
-   "title": "9조원 쏟아붓고 적자...스포츠 OTT 다즌, 매각 검토",
-   "url": "https://zdnet.co.kr/view/?no=20261225070901",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]세계적인 스포츠 전문 OTT 다즌(DAZN)이 매각을 포함한 사업 재편 방안을 검토하고 있다. 유럽 주요 축구리그 중계권을 확보하며 글로벌 시장에서 몸집을 키웠지만 연간 손실이 10억 달러에 육박한다.로이터통신은 소식통 3명을 인용해 다즌이 회사 매각을 포함한 전략적 선택지를 검토하고 있다고 보도했다. 매각 외에도 다른 플랫폼과의 합병이나 전략적 제휴 등이 논의되고 있으며 기업",
-   "published": "2026-12-25T07:30:01+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.59,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "주미 中대사관, 트럼프 '칩 통제법' 서명 방침에 즉각 반발",
-   "url": "https://www.etnews.com/20261225000009",
-   "source": "전자신문",
-   "summary": "주미 중국대사관이 도널드 트럼프 미국 대통령의 대(對)중국 반도체 수출통제법안 서명 방침에 강하게 반발하며 단호한 대응을 예고했다. 미국과 중국이 무역휴전을 6개월 연장하기로 발표한 지 하루 만에 양국 간 긴장이 다시 고조될 가능성이 제기된다. 로이터통신에 따르면 주미 중국대사관은 24일(현지시간) 오후 성명을 내고 “중국은 미국에 무역·기술 사안을 정치화하고 무기화하는 행위를 그만두고 법안",
-   "published": "2026-12-25T07:22:05+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.56,
-   "feed": "전자신문"
-  },
-  {
-   "title": "트럼프, 대중 반도체 수출통제법 “거부권 행사 않고 서명할 것”",
-   "url": "https://www.etnews.com/20261225000008",
-   "source": "전자신문",
-   "summary": "도널드 트럼프 미국 대통령이 연방의회를 만장일치로 통과한 대(對)중국 반도체 수출통제 강화법에 서명하겠다는 뜻을 밝혔다. 미국과 중국이 무역 휴전을 내년 7월 10일까지 6개월 연장하기로 발표한 지 불과 하루 만에 나온 결정으로, 양국 간 기술 패권 갈등이 다시 격화할 조짐을 보이고 있다. 트럼프 대통령은 24일(현지시간) 미 NBC 방송과의 전화 인터뷰에서 “이 법안은 많은 문제를 야기할 ",
-   "published": "2026-12-25T07:16:22+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.55,
-   "feed": "전자신문"
-  },
-  {
-   "title": "스페이스X, 우크라이나 사용제한 인정...드론전투 활용에 제동",
-   "url": "https://zdnet.co.kr/view/?no=20261225070219",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]스페이스X가 우크라이나에서 위성통신 서비스 스타링크가 군사용 드론에 활용되는 것을 막기 위해 단말기 이동속도에 따라 통신 이용을 제한했다고 인정했다.23일(현지시간) 로이터통신에 따르면 스페이스X는 지난 10월 우크라이나에서 스타링크가 허가되지 않은 드론 전투에 활용되는 정황을 확인하고 이용 제한 조치를 시행했다. 스페이스X가 제한한 것은 인터넷 데이터 전송속도가 아니라 고속으",
-   "published": "2026-12-25T07:15:01+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.55,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "日정부, NTT도코모 5G SA 통신장애에 행정지도",
-   "url": "https://zdnet.co.kr/view/?no=20261225064415",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]일본 최대 이동통신사 NTT도코모가 5G 단독모드(SA) 서비스에서 열흘 남짓 사이 세 차례 대규모 통신장애를 일으켜 정부의 행정지도를 받았다. 앞선 장애를 복구하는 과정에서 생긴 문제가 또 다른 통신장애로 이어진 것으로 드러났다.24일(현지시간) 일본 IT미디어에 따르면 일본 총무성은 NTT도코모에 지난달 발생한 5G SA 통신장애 3건과 관련해 엄중 주의와 함께 재발 방지 ",
-   "published": "2026-12-25T07:00:01+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "equip"
-   ],
-   "samsung": false,
-   "score": 5.5,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "“10억 계좌 반토막 났어도 월 배당 770만원”…퇴사 후 93년생 배당 파이어족이 살아남는 법",
-   "url": "https://www.etnews.com/20261224000304",
-   "source": "전자신문",
-   "summary": "증시 급락으로 주식 계좌 평가액이 고점 대비 크게 줄었지만 매달 770만원 안팎의 배당금을 받는 1993년생 투자자가 주목받고 있다. 자산을 불리는 것보다 매달 들어오는 현금흐름에 집중한 커버드콜 상장지수펀드(ETF) 투자 전략이다. 최근 유튜브 채널 '현대차증권 TV'에 출연한 '이프로의 배당라이프' 운영자이자 '배당 투자 처음 공부'의 저자 이상규 작가는 월급 230만원대 직장인에서 배당",
-   "published": "2026-12-25T06:00:00+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.34,
-   "feed": "전자신문"
-  },
-  {
-   "title": "초음파 검사도 로봇이?…몸 위 움직이며 장기 살핀다",
-   "url": "https://www.etnews.com/20261223000476",
-   "source": "전자신문",
-   "summary": "로봇팔이 사람의 몸 위를 움직이며 초음파 검사를 하는 영상이 화제입니다. 중국 광둥성인민병원은 호주 초음파 전문가들을 초청해 여러 장기를 살펴볼 수 있는 자율 초음파 로봇을 선보였습니다. 중국 의료로봇 기업 쿠보트에 따르면 자사의 초음파 로봇은 검사 영상을 분석해 탐촉자의 위치와 각도, 몸을 누르는 힘을 조절합니다. 또 검사에 필요한 단면을 저장하고 측정과 진단을 보조할 수 있습니다. 영상이",
-   "published": "2026-12-25T06:00:00+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.34,
-   "feed": "전자신문"
-  },
-  {
-   "title": "[인사] 공정거래위원회",
-   "url": "https://zdnet.co.kr/view/?no=20261225044415",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]◇과장급 전보 ▲시장분석팀장 이현준",
-   "published": "2026-12-25T04:44:15+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.13,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "[인사] 기후에너지환경부",
-   "url": "https://zdnet.co.kr/view/?no=20261225044022",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]◇과장급 전보 ▲기후에너지신산업과장 윤재웅",
-   "published": "2026-12-25T04:40:22+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 5.12,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "반도체 가동 전 하천부터 점검…경기도, 용인 클러스터 상시 환경관리",
-   "url": "https://www.etnews.com/20261225000006",
-   "source": "전자신문",
-   "summary": "경기도가 용인 반도체클러스터의 본격적인 가동을 앞두고 상시 환경관리체계 구축에 나섰다. 경기도는 지난 23일 용인 반도체클러스터 일반산업단지 내 반도체 생산시설(FAB)의 시험운전에 맞춰 4개 실·국 합동 현장점검을 실시했다고 25일 밝혔다. 내년 3월 반도체 제조공정 가동에 앞서 주변 하천의 수질과 수위 변화를 살피고 환경 이상 발생 시 신속하게 대응하기 위해서다. 용인 반도체클러스터는 방",
-   "published": "2026-12-25T03:31:52+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 4.93,
-   "feed": "전자신문"
-  },
-  {
-   "title": "차량 접합유리 중간막 특허분쟁...세키스이, 쿠라레코리아에 우위",
-   "url": "https://zdnet.co.kr/view/?no=20261224215546",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]일본 화학기업 세키스이화학공업(Sekisui Chemical·아래 세키스이)이 자국 경쟁사 쿠라레(Kuraray)의 한국법인인 쿠라레코리아와 한국에서 벌이고 있는 특허분쟁에서 우위를 점했다. 두 업체는 차량 디스플레이 등에 적용하는 접합유리 중간막 특허를 놓고 다투고 있다. 쿠라레코리아는 2025년 2월 세키스이의 차량용 접합유리 중간막 특허 5건에 대해 무효심판을 청구했다. ",
-   "published": "2026-12-25T00:29:48+09:00",
-   "date": "2026-12-25",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 4.42,
+   "score": 2.0,
    "feed": "ZDNet Korea"
   },
   {
@@ -435,25 +1265,25 @@
    "feed": "삼성 파운드리"
   },
   {
-   "title": "[단독] 삼성전자 공장 덕에…美 테일러시 하수도 요금 인상 미뤘다",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNkZCX1o3RjBoNElZVjMxSWV2cEJiejFkSnQtYVd6Tm9Vdk9fMDlKcFIzMzZ2Tm1UM2dac0hmWUYxRkhhQ2lRUDlDbFBSVUpIb0dsaTh1ZmdCMWNfRlJF?oc=5",
-   "source": "스마트투데이",
-   "summary": "[단독] 삼성전자 공장 덕에…美 테일러시 하수도 요금 인상 미뤘다 스마트투데이",
-   "published": "2026-12-24T11:41:00+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "foundry"
-   ],
-   "samsung": true,
-   "score": 13.28,
-   "feed": "삼성 파운드리"
-  },
-  {
    "title": "3분기 파운드리 2.0 매출 32% 증가…TSMC 43%·삼성전자 4%",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1WLWhsTDh6T0VZX3NObzI3TkZ3OWpKUFc4T3dCSnozd2E5eEVYczVJdEJIeWsxUExrZFJNQ0NaVEYyYnFlZjJNSFRtWnBGY3hLUmp2eTNRckwzd3NibDFHSi14TnhZbWwxUFE?oc=5",
    "source": "컨슈머타임스",
    "summary": "3분기 파운드리 2.0 매출 32% 증가…TSMC 43%·삼성전자 4% 컨슈머타임스",
    "published": "2026-12-24T09:10:51+09:00",
+   "date": "2026-12-24",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": true,
+   "score": 13.0,
+   "feed": "삼성 파운드리"
+  },
+  {
+   "title": "[단독] 삼성전자 공장 덕에…美 테일러시 하수도 요금 인상 미뤘다",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oNkZCX1o3RjBoNElZVjMxSWV2cEJiejFkSnQtYVd6Tm9Vdk9fMDlKcFIzMzZ2Tm1UM2dac0hmWUYxRkhhQ2lRUDlDbFBSVUpIb0dsaTh1ZmdCMWNfRlJF?oc=5",
+   "source": "스마트투데이",
+   "summary": "[단독] 삼성전자 공장 덕에…美 테일러시 하수도 요금 인상 미뤘다 스마트투데이",
+   "published": "2026-12-24T11:41:00+09:00",
    "date": "2026-12-24",
    "tags": [
     "foundry"
@@ -473,7 +1303,7 @@
     "foundry"
    ],
    "samsung": true,
-   "score": 11.29,
+   "score": 11.0,
    "feed": "삼성 파운드리"
   },
   {
@@ -502,7 +1332,7 @@
     "foundry"
    ],
    "samsung": true,
-   "score": 10.8,
+   "score": 10.0,
    "feed": "삼성 파운드리"
   },
   {
@@ -516,7 +1346,21 @@
     "foundry"
    ],
    "samsung": false,
-   "score": 10.67,
+   "score": 9.0,
+   "feed": "삼성 파운드리"
+  },
+  {
+   "title": "삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DRFEtN3JGd05kSmtfdFh5SktLNlRibmhPclp4U0M0R2dVaExPdFJ0dlZGMkxKcU93bWdUVzA5TGlCMjNTVHJabUlfUkJXeGdiMGFybXJsTFplc3BGTUhsZ1U2WEo3QQ?oc=5",
+   "source": "디일렉",
+   "summary": "삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 디일렉",
+   "published": "2026-12-24T15:36:38+09:00",
+   "date": "2026-12-24",
+   "tags": [
+    "equip"
+   ],
+   "samsung": true,
+   "score": 8.0,
    "feed": "삼성 파운드리"
   },
   {
@@ -530,81 +1374,36 @@
     "foundry"
    ],
    "samsung": true,
-   "score": 9.88,
+   "score": 8.0,
    "feed": "TSMC"
   },
   {
-   "title": "삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DRFEtN3JGd05kSmtfdFh5SktLNlRibmhPclp4U0M0R2dVaExPdFJ0dlZGMkxKcU93bWdUVzA5TGlCMjNTVHJabUlfUkJXeGdiMGFybXJsTFplc3BGTUhsZ1U2WEo3QQ?oc=5",
-   "source": "디일렉",
-   "summary": "삼성 EUV 블랭크마스크 국산화 눈앞…내년 2월 재평가 디일렉",
-   "published": "2026-12-24T15:36:38+09:00",
+   "title": "Samsung unveils Exynos 2700 with side-by-side packaging to cut heat resistance",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVXdNSzdBbHgzRW1rM1JpV2t5bXlhTnlwT0FsLTFlV3pGVjNoZnd1RTlYSTZyS3pBVHFYMEZGbmc4S0hlMV9LYThSTlFlN3Jxc0w5NXVIQl9tTTM5YXVTNlp0eHJ6c0ZqYTQzcVB5VF9TbG9nLUNrdXd6YWhnb1Ywb2lRWmV4a2tfNzl1eA?oc=5",
+   "source": "digitimes",
+   "summary": "Samsung unveils Exynos 2700 with side-by-side packaging to cut heat resistance digitimes",
+   "published": "2026-12-24T08:58:53+09:00",
    "date": "2026-12-24",
    "tags": [
-    "equip"
-   ],
-   "samsung": true,
-   "score": 8.94,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "삼성전자, HBM 출하량 이어 매출도 '1위' 전망⋯2년만에 '대변신'",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE13cnVDNTJ3cVRXMU93Mm9tbmY3TE1uc1ZRQjBTekZNdy1nYmNxTVlzc2s0MnhQMjFhajRfYzQ4NWtZWFhBVTVOMXhHOA?oc=5",
-   "source": "아이뉴스24",
-   "summary": "삼성전자, HBM 출하량 이어 매출도 '1위' 전망⋯2년만에 '대변신' 아이뉴스24",
-   "published": "2026-12-24T15:36:48+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "memory",
-    "market"
-   ],
-   "samsung": true,
-   "score": 8.94,
-   "feed": "HBM"
-  },
-  {
-   "title": "Samsung Galaxy S27 Ultra Leak Reveals 2nm Chip, Pro Model, and Silicon-Carbon Battery Overhaul",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vQlhjbmdsOWRPNXQ0cC1NbHlxWm1mZTFWNHFiR3M0TUdjU2xXa1ZPRTM5S1JoVEhfTzJFZmkzYWFPMUlMVlQxUWxtSHZDUi1mMHZJb2NqSTNBUy1nTmdhOUZWQ0s1Tko0c3hOZHJsTnYxTmlBRlE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "Samsung Galaxy S27 Ultra Leak Reveals 2nm Chip, Pro Model, and Silicon-Carbon Battery Overhaul BigGo Finance",
-   "published": "2026-12-24T05:02:46+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "foundry"
+    "pkg"
    ],
    "samsung": true,
    "score": 8.0,
    "feed": "Foundry EN"
   },
   {
-   "title": "하이닉스 대미 투자 고민…440억달러 실탄? D램 팹 지을 수도 없고",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wc0E1Qlc5MFgtZDhOT0ZuUk9SNFZJNHVuUldCQlF4UGpSVDdFcHMtRTljU1Y5WFlQbzlRRTA5Q1Y2aWU2LUdQZ3QtZmdlN3NvcjMxN2xVcGlURFJlel8xaS02UHJHY3IwZkE?oc=5",
-   "source": "한겨레",
-   "summary": "하이닉스 대미 투자 고민…440억달러 실탄? D램 팹 지을 수도 없고 한겨레",
-   "published": "2026-12-24T19:28:00+09:00",
+   "title": "[메가이슈] 삼성전자, 내년 ′HBM′ 왕좌 탈환하나…4분기 ′40조 배당′ 기대감",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XZ2tFSjhSdm4ydDE2cUZRTmwtZjZWVnp5LVdnQm0wQjlwRUM2X0lUMGdHeEZnakNNU1ZBUGZtZlpkOHlRdFdUTHM0b0ltM3hmSnVUczRuZnpzTGFHTmJNSmdTcGVNTFcwU2FBT0R6SE5aQdIBckFVX3lxTE9XZ2tFSjhSdm4ydDE2cUZRTmwtZjZWVnp5LVdnQm0wQjlwRUM2X0lUMGdHeEZnakNNU1ZBUGZtZlpkOHlRdFdUTHM0b0ltM3hmSnVUczRuZnpzTGFHTmJNSmdTcGVNTFcwU2FBT0R6SE5aQQ?oc=5",
+   "source": "메가경제",
+   "summary": "[메가이슈] 삼성전자, 내년 ′HBM′ 왕좌 탈환하나…4분기 ′40조 배당′ 기대감 메가경제",
+   "published": "2026-12-24T08:59:41+09:00",
    "date": "2026-12-24",
    "tags": [
-    "memory",
-    "market"
-   ],
-   "samsung": false,
-   "score": 7.58,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "코스피, 성탄 연휴 앞두고 0.4% 상승 마감…기관 1.6조원 순매수",
-   "url": "https://www.etnews.com/20261224000191",
-   "source": "전자신문",
-   "summary": "코스피가 기관의 1조6000억원대 순매수에 힘입어 이틀 연속 상승했다. 정부가 전날 미래대응기금 여유자금의 위탁 운용을 시작한 가운데 투신·사모펀드와 금융투자가 매수세를 이끌었다. 한국거래소에 따르면 24일 코스피는 전 거래일보다 0.44% 오른 5246.43에 거래를 마쳤다. 코스닥은 0.45% 내린 737.23에 마감했다. 삼성전자는 1.60% 오른 18만3700원, SK하이닉스는 0.0",
-   "published": "2026-12-24T16:27:31+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "memory",
-    "market"
+    "memory"
    ],
    "samsung": true,
-   "score": 7.08,
-   "feed": "전자신문"
+   "score": 8.0,
+   "feed": "HBM"
   },
   {
    "title": "‘AI붐’이 견인한 글로벌 파운드리 2.0 매출…“모멘텀 내년까지 이어질 듯”",
@@ -621,45 +1420,18 @@
    "feed": "TSMC"
   },
   {
-   "title": "AI가 설계한 반도체 배치도 94.5%, 내구성 시험서 사람에 뒤처져",
-   "url": "https://zdnet.co.kr/view/?no=20261224175942",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]AI 에이전트가 설계한 반도체 회로 배치도가 기본 검사를 통과했지만, 숨겨 둔 내구성 시험에서는 대부분 사람 전문가의 설계보다 약한 항목이 드러났다. 중국 칭화대학교와 스위스 취리히연방공과대학교 연구진은 2026년 12월 21일 논문 공개 사이트 아카이브(arXiv)에 이 시험 'BeyondDRC'의 결과를 공개했다. 반도체 배치도란 회로의 부품과 배선을 실제 칩 위에 어떻게 ",
-   "published": "2026-12-24T17:59:42+09:00",
+   "title": "하이닉스 대미 투자 고민…440억달러 실탄? D램 팹 지을 수도 없고",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wc0E1Qlc5MFgtZDhOT0ZuUk9SNFZJNHVuUldCQlF4UGpSVDdFcHMtRTljU1Y5WFlQbzlRRTA5Q1Y2aWU2LUdQZ3QtZmdlN3NvcjMxN2xVcGlURFJlel8xaS02UHJHY3IwZkE?oc=5",
+   "source": "한겨레",
+   "summary": "하이닉스 대미 투자 고민…440억달러 실탄? D램 팹 지을 수도 없고 한겨레",
+   "published": "2026-12-24T19:28:00+09:00",
    "date": "2026-12-24",
    "tags": [
+    "memory",
     "market"
    ],
    "samsung": false,
-   "score": 6.34,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "올해 D램·내년 HBM…삼성, SK하이닉스 제치고 ‘메모리 왕좌’ 노린다",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GZEpBd01HeHV0Ni04VXNfQUszUjYxV0NxcnM4cmlYWjB4cW4wWHB1c3ZzSzJXbU1sckhkZ3BTR0xjaDA5dFFycHJpNl9IMTBJeUpxVDRhVWh3SEFXODljVHp0VnE3NUdQdWxJdFNUNGVSVEnSAXdBVV95cUxPZm93RzRJeC02RHVQQlVYakl1ZnBfRUdYYjl2aENhVmZvenlaMmJuZ2cwYkQ0UVg5eXFrZmtyT1NpV1c3dm9GWDVPRUt0NzdRU0lkRHVYUUdPNEkza2tGOHZyNjkxdG05TEF3d1BPb2d4bm5GdG53SQ?oc=5",
-   "source": "인사이트코리아",
-   "summary": "올해 D램·내년 HBM…삼성, SK하이닉스 제치고 ‘메모리 왕좌’ 노린다 인사이트코리아",
-   "published": "2026-12-24T11:43:54+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "memory"
-   ],
-   "samsung": true,
-   "score": 6.29,
-   "feed": "HBM"
-  },
-  {
-   "title": "2027 글로벌 반도체 공급망, 美 중심으로 재편…반도체 생산기지 확보 속도",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnZpc3liSFcwaWtaanFiMXJ6anFrenpvSU85NjJMRlhVZjdoSUJxRGlkTWFtZ01hTGFHd2NQVVpCSnVDMERwVTlCYm9LT0N4Nzdxd0hWSGVQQjRjWUFqN1FMTFY2N0pu?oc=5",
-   "source": "테크월드",
-   "summary": "2027 글로벌 반도체 공급망, 美 중심으로 재편…반도체 생산기지 확보 속도 테크월드",
-   "published": "2026-12-24T11:00:00+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 6.17,
+   "score": 6.0,
    "feed": "삼성 파운드리"
   },
   {
@@ -677,75 +1449,18 @@
    "feed": "Foundry EN"
   },
   {
-   "title": "TSMC Has Practically Zero Breathing Room For Its 2nm, 3nm & 5nm Nodes As AI Datacenter Customers Push Wafer Manufacturer’s Foundry Utilization Rate To 97%",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkptOWloWlhxRVZDZnJubjhvUkVQSEtsNDJ2c2szZ1hoVmllel9YZmhLeXVpblBnQU5jSXdkSzJ6SnJHRjJRVVRicnVEOXFZUWxocVpYejlWTWtfZUFOYzFmbWlfRThEeDE2dHZmSjBBNnRkTFNPWEJaMVZjNlk1VkZSNGsyUXlE0gGOAUFVX3lxTE5UbWN2aFNRaVFRcllOY05PMGduVlVSVHNFSkZjYmpaOGxxemQ2NzI4Vi0wVU5WT05yOGVSbGhNTV80cVVReEhFeEJQZmJVbFNERkxQRzdVY2k5ajVxc0wyZy1wQlU4MzNZcURvY2tNM3FHLTNQYU9ZY1RnajJrWVA2bFVSSnVjVklDRVBWZnc?oc=5",
-   "source": "Wccftech",
-   "summary": "TSMC Has Practically Zero Breathing Room For Its 2nm, 3nm & 5nm Nodes As AI Datacenter Customers Push Wafer Manufacturer’s Foundry Utilization Rate To 97% Wccftech",
-   "published": "2026-12-24T20:56:14+09:00",
+   "title": "올해 D램·내년 HBM…삼성, SK하이닉스 제치고 ‘메모리 왕좌’ 노린다",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GZEpBd01HeHV0Ni04VXNfQUszUjYxV0NxcnM4cmlYWjB4cW4wWHB1c3ZzSzJXbU1sckhkZ3BTR0xjaDA5dFFycHJpNl9IMTBJeUpxVDRhVWh3SEFXODljVHp0VnE3NUdQdWxJdFNUNGVSVEnSAXdBVV95cUxPZm93RzRJeC02RHVQQlVYakl1ZnBfRUdYYjl2aENhVmZvenlaMmJuZ2cwYkQ0UVg5eXFrZmtyT1NpV1c3dm9GWDVPRUt0NzdRU0lkRHVYUUdPNEkza2tGOHZyNjkxdG05TEF3d1BPb2d4bm5GdG53SQ?oc=5",
+   "source": "인사이트코리아",
+   "summary": "올해 D램·내년 HBM…삼성, SK하이닉스 제치고 ‘메모리 왕좌’ 노린다 인사이트코리아",
+   "published": "2026-12-24T11:43:54+09:00",
    "date": "2026-12-24",
    "tags": [
-    "foundry"
-   ],
-   "samsung": false,
-   "score": 5.83,
-   "feed": "Foundry EN"
-  },
-  {
-   "title": "AI Demand Pushes TSMC Capacity Utilization to 97%, With 2nm/3nm/5nm Lines Nearly Full; Advanced Nodes to See 5%–10% Price Hike in 2027",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTW9NYW9rNXhZSm1BdXc5Y2ZNR1JDanVkVjJoZUxoZU5XbHNGcFRmLU9Jb3BsY25YT3VJS3U1ZjY1TnJYUFM5Z1lqNE1FZnFGOXpGbjdhZ1ZBVVV5c2xyZ2VZdmFkZnNGNExudTFvS1p0SmpxZVE?oc=5",
-   "source": "BigGo Finance",
-   "summary": "AI Demand Pushes TSMC Capacity Utilization to 97%, With 2nm/3nm/5nm Lines Nearly Full; Advanced Nodes to See 5%–10% Price Hike in 2027 BigGo Finance",
-   "published": "2026-12-24T20:54:32+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "foundry"
-   ],
-   "samsung": false,
-   "score": 5.82,
-   "feed": "Foundry EN"
-  },
-  {
-   "title": "TSMC, AI 칩 위에 메모리 쌓나…엔비디아 등이 생산 요청",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fREdsMHpPb3pLQlBrNy1ObEMtM1FHOFJzZW5MMjFVTlVhalBYV3FiVjBvVERmSkhUajZBa0I2UmhjTnpTNXNzZEh5Yw?oc=5",
-   "source": "재경일보",
-   "summary": "TSMC, AI 칩 위에 메모리 쌓나…엔비디아 등이 생산 요청 재경일보",
-   "published": "2026-12-24T18:21:00+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "foundry",
     "memory"
    ],
-   "samsung": false,
-   "score": 5.4,
-   "feed": "TSMC"
-  },
-  {
-   "title": "DEEPX DX-M2: 80 TOPS at About 5W on 2nm, at CES 2027",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PSmROV0U4UzMyRmV4LXZzN1JRY3otVmktSVQwcnBRRFdZXy1qbFk2dmlFZkY2WTRPZEVGYXl5NlBhOGp5RU96QjBTNy0xRUF2blI4NUFFSVFoQXpwenNVQ2xSODViYV9XOU1WZEFZMWVNelpNc0lv?oc=5",
-   "source": "Hardware Busters",
-   "summary": "DEEPX DX-M2: 80 TOPS at About 5W on 2nm, at CES 2027 Hardware Busters",
-   "published": "2026-12-24T17:30:00+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "foundry"
-   ],
-   "samsung": false,
-   "score": 5.25,
-   "feed": "Foundry EN"
-  },
-  {
-   "title": "산타 할아버지 '크리스마스이브 밤 11시'에 한국 지나간다?…올해도 시작되는 산타 추적 작전",
-   "url": "https://www.etnews.com/20261224000165",
-   "source": "전자신문",
-   "summary": "크리스마스이브인 24일, 전 세계 어린이들에게 선물을 전달하는 산타클로스의 여정을 추적하기 위한 특별한 작전이 시작된다. 미국과 캐나다가 공동 운영하는 북미항공우주방위사령부(NORAD)는 올해도 공식 산타 추적 홈페이지를 통해 전 세계에 산타의 이동 경로를 공개한다. 평소 항공기와 미사일, 우주발사체 등의 움직임을 감시하는 NORAD는 매년 크리스마스이브가 되면 레이더와 인공위성, 전투기 등",
-   "published": "2026-12-24T22:30:00+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 4.09,
-   "feed": "전자신문"
+   "samsung": true,
+   "score": 6.0,
+   "feed": "HBM"
   },
   {
    "title": "TSMC, 2031년까지 12인치 포토마스크 시험생산라인 구축",
@@ -762,11 +1477,82 @@
    "feed": "TSMC"
   },
   {
+   "title": "2027 글로벌 반도체 공급망, 美 중심으로 재편…반도체 생산기지 확보 속도",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10ZnZpc3liSFcwaWtaanFiMXJ6anFrenpvSU85NjJMRlhVZjdoSUJxRGlkTWFtZ01hTGFHd2NQVVpCSnVDMERwVTlCYm9LT0N4Nzdxd0hWSGVQQjRjWUFqN1FMTFY2N0pu?oc=5",
+   "source": "테크월드",
+   "summary": "2027 글로벌 반도체 공급망, 美 중심으로 재편…반도체 생산기지 확보 속도 테크월드",
+   "published": "2026-12-24T11:00:00+09:00",
+   "date": "2026-12-24",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 4.0,
+   "feed": "TSMC"
+  },
+  {
+   "title": "TSMC, AI 칩 위에 메모리 쌓나…엔비디아 등이 생산 요청",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9fREdsMHpPb3pLQlBrNy1ObEMtM1FHOFJzZW5MMjFVTlVhalBYV3FiVjBvVERmSkhUajZBa0I2UmhjTnpTNXNzZEh5Yw?oc=5",
+   "source": "재경일보",
+   "summary": "TSMC, AI 칩 위에 메모리 쌓나…엔비디아 등이 생산 요청 재경일보",
+   "published": "2026-12-24T18:21:00+09:00",
+   "date": "2026-12-24",
+   "tags": [
+    "foundry",
+    "memory"
+   ],
+   "samsung": false,
+   "score": 4.0,
+   "feed": "TSMC"
+  },
+  {
    "title": "Apple A20 Pro: Inside the iPhone 18 Pro’s TSMC 2nm Processor",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUlg0a0dMV1NFTmpseVJWY0VLQ3lXWXNfd3ltOENSZFppNTJmbDE0aXBVSzdhMG1wN3A4QmxUSkFuaDJ3RE1FR19YbzdnOE1teE1CdUFpMEoyQkZnUE5GX3lZaTFBZEpwNERzdlFZUXZtT2F4N3hfOERDcVVOVFJGUA?oc=5",
    "source": "TechInsights",
    "summary": "Apple A20 Pro: Inside the iPhone 18 Pro’s TSMC 2nm Processor TechInsights",
    "published": "2026-12-24T02:55:12+09:00",
+   "date": "2026-12-24",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 4.0,
+   "feed": "Foundry EN"
+  },
+  {
+   "title": "TSMC Has Practically Zero Breathing Room For Its 2nm, 3nm & 5nm Nodes As AI Datacenter Customers Push Wafer Manufacturer’s Foundry Utilization Rate To 97%",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkptOWloWlhxRVZDZnJubjhvUkVQSEtsNDJ2c2szZ1hoVmllel9YZmhLeXVpblBnQU5jSXdkSzJ6SnJHRjJRVVRicnVEOXFZUWxocVpYejlWTWtfZUFOYzFmbWlfRThEeDE2dHZmSjBBNnRkTFNPWEJaMVZjNlk1VkZSNGsyUXlE0gGOAUFVX3lxTE5UbWN2aFNRaVFRcllOY05PMGduVlVSVHNFSkZjYmpaOGxxemQ2NzI4Vi0wVU5WT05yOGVSbGhNTV80cVVReEhFeEJQZmJVbFNERkxQRzdVY2k5ajVxc0wyZy1wQlU4MzNZcURvY2tNM3FHLTNQYU9ZY1RnajJrWVA2bFVSSnVjVklDRVBWZnc?oc=5",
+   "source": "Wccftech",
+   "summary": "TSMC Has Practically Zero Breathing Room For Its 2nm, 3nm & 5nm Nodes As AI Datacenter Customers Push Wafer Manufacturer’s Foundry Utilization Rate To 97% Wccftech",
+   "published": "2026-12-24T20:56:14+09:00",
+   "date": "2026-12-24",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 4.0,
+   "feed": "Foundry EN"
+  },
+  {
+   "title": "DEEPX DX-M2: 80 TOPS at About 5W on 2nm, at CES 2027",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PSmROV0U4UzMyRmV4LXZzN1JRY3otVmktSVQwcnBRRFdZXy1qbFk2dmlFZkY2WTRPZEVGYXl5NlBhOGp5RU96QjBTNy0xRUF2blI4NUFFSVFoQXpwenNVQ2xSODViYV9XOU1WZEFZMWVNelpNc0lv?oc=5",
+   "source": "Hardware Busters",
+   "summary": "DEEPX DX-M2: 80 TOPS at About 5W on 2nm, at CES 2027 Hardware Busters",
+   "published": "2026-12-24T17:30:00+09:00",
+   "date": "2026-12-24",
+   "tags": [
+    "foundry"
+   ],
+   "samsung": false,
+   "score": 4.0,
+   "feed": "Foundry EN"
+  },
+  {
+   "title": "TSMC's 2nm A16 Capacity in Crisis, NVIDIA Forced to Modify Chip Design, Orders Booked Through 2028",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DNmt6clVZb2cxRmc4NGFqYVNWd1BhOE1reEhVQVRJRHY2M3BNdlRqQ0xyOFRJZWJkaGFpX0QxQzU2alB1ZVNWbXExU3dkS3lOeUdpNGdqbDZUNjBUSEg3bg?oc=5",
+   "source": "finance.biggo.com",
+   "summary": "TSMC's 2nm A16 Capacity in Crisis, NVIDIA Forced to Modify Chip Design, Orders Booked Through 2028 finance.biggo.com",
+   "published": "2026-12-24T11:20:24+09:00",
    "date": "2026-12-24",
    "tags": [
     "foundry"
@@ -790,256 +1576,18 @@
    "feed": "Foundry EN"
   },
   {
-   "title": "서태지 “은퇴 아닌 잠정 휴기…기억력 잃어가는 부모님 돌보는 중”",
-   "url": "https://www.etnews.com/20261224000298",
-   "source": "전자신문",
-   "summary": "가수 서태지(54)가 12년째 이어진 음악 활동 공백의 배경을 직접 밝혔다. 부모님의 돌봄을 맡게 된 데다 가족과 음악 활동 사이에서 균형을 찾는 데 어려움을 겪으면서 작업 재개 시점도 불투명해졌다는 설명이다. 다만 은퇴설에는 선을 그었다. 서태지는 24일 자신의 인스타그램에 '보고싶은 친구들과 나의 이야기'라는 제목의 글을 올리고 최근 생활과 음악 작업에 대한 생각을 공개했다. 그는 최근 ",
-   "published": "2026-12-24T21:12:26+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.87,
-   "feed": "전자신문"
-  },
-  {
-   "title": "“SKY 합격이 플랜B였다”…2500명이 쿨하게 등록 포기하고 선택한 곳은",
-   "url": "https://www.etnews.com/20261224000288",
-   "source": "전자신문",
-   "summary": "서울대·연세대·고려대 등 이른바 SKY 대학의 2027학년도 수시 최초 합격자 가운데 2,540명이 등록을 포기한 것으로 나타났다. 최근 6년 사이 가장 큰 규모다. 의대 모집 인원 확대와 지역의사제 도입이 맞물리면서 최상위권 수험생들의 대학 간 이동이 한층 활발해진 결과로 풀이된다. 24일 종로학원에 따르면 서울대·연세대·고려대의 2027학년도 수시 최초 합격자 7,154명 가운데 35.5",
-   "published": "2026-12-24T21:00:18+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.84,
-   "feed": "전자신문"
-  },
-  {
-   "title": "[카드뉴스] AI는 사람의 일을 뺏었을까요, 키웠을까요",
-   "url": "https://zdnet.co.kr/view/?no=20261224094646",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. AI는 사람의 일을 뺏었을까요, 아니면 키웠을까요? AI의 힘은 정말 부쩍 커졌는데요. AI가 글을 읽고 쓰는 작은 조각을 '토큰'이라고 해요. 2024년에는 묻는 말에 답하며 부탁 한 번에 수천 토큰을 만들었다면, 2026년에는 여러 AI가 팀처럼 협력해 수백만 토큰을 만들어내요. 변호사가 며칠 걸리던 일도 달라졌어요. 비슷한 사건 수백 건",
-   "published": "2026-12-24T20:52:18+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.82,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "성탄 주말 영하 16도 전국 강추위…충청·호남·제주 최대 30㎝ 넘는 폭설",
-   "url": "https://www.etnews.com/20261224000166",
-   "source": "전자신문",
-   "summary": "크리스마스인 25일 오후부터 북쪽에서 찬 공기가 내려오면서 전국에 강추위가 찾아오겠다. 성탄절과 이어지는 주말에는 최저 기온이 영하 16도까지 떨어지고 충청권과 전라권, 제주도를 중심으로 많은 눈이 내리겠다. 24일 오전 기상청에 따르면 성탄절인 25일 전국의 아침 최저기온은 영하 4~영상 6도, 낮 최고기온은 영상 1~11도로 예보됐다. 전국이 대체로 흐리다가 오후부터 차차 맑아지겠으나 충",
-   "published": "2026-12-24T19:30:00+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.59,
-   "feed": "전자신문"
-  },
-  {
-   "title": "에이티즈, 멜론 청취자 1년 새 3배 늘었다…올해 7582만회 재생",
-   "url": "https://zdnet.co.kr/view/?no=20261224192452",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]그룹 에이티즈(ATEEZ)의 올해 멜론 청취자 수가 지난해보다 3배 늘어난 것으로 나타났다. 한 해 동안 국내 앨범 3장을 발매하며 활동을 이어간 가운데 신곡 흥행과 기존 발매곡의 꾸준한 인기가 청취자 확대를 이끌었다.카카오엔터테인먼트는 음악 플랫폼 멜론의 '2026 연말결산' 캠페인을 통해 에이티즈의 올해 음원 성과를 공개했다고 24일 밝혔다.에이티즈의 올해 멜론 누적 스트리",
-   "published": "2026-12-24T19:31:01+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.59,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "SK스토아, 패션 취급고 6.1% 증가…자체 브랜드 '헬렌카렌' 주문액 27%↑",
-   "url": "https://zdnet.co.kr/view/?no=20261224192211",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]SK스토아가 자체 브랜드(PB)와 단독 패션 브랜드를 중심으로 패션 사업을 확대하고 있다. TV 방송 전 모바일 선주문을 받고 방송 이후에도 숏폼 콘텐츠로 판매를 이어가는 등 판매 채널을 연계한 전략이 성과를 내고 있다.SK스토아는 올해 1~11월 패션 상품군 취급고가 전년 동기 대비 6.1% 증가했다고 22일 밝혔다. 패션은 SK스토아의 유형 상품 가운데 취급고 비중이 가장 ",
-   "published": "2026-12-24T19:26:01+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.58,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "네오팜 더마비, CJ온스타일서 피부장벽 관리 제품 '제로이치' 판매",
-   "url": "https://zdnet.co.kr/view/?no=20261224192028",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]네오팜의 바디케어 브랜드 더마비가 겨울철 보습 제품 수요에 맞춰 홈쇼핑 판매에 나선다.네오팜은 오는 25일 오후 10시45분 CJ온스타일 '소이현의 겟잇스타일'에서 더마비의 '제로이치 판테인 로션'과 '제로이치 판테인 크림'을 선보인다고 24일 밝혔다.제로이치는 건조하고 민감한 피부를 관리하기 위한 제품군이다. 세라마이드와 판테놀 등 보습 성분을 나노 크기의 리포좀에 담은 '세",
-   "published": "2026-12-24T19:20:28+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.56,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "휴젤 웰라쥬, 올리브영 손잡고 해리포터 협업 제품 출시",
-   "url": "https://zdnet.co.kr/view/?no=20261224191232",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]휴젤의 화장품 브랜드 웰라쥬가 해리포터 지식재산권(IP)을 활용한 한정판 제품을 선보인다.휴젤은 올리브영과 협업해 웰라쥬의 대표 제품군인 '리얼 히알루로닉' 4종을 해리포터 에디션으로 출시한다고 24일 밝혔다.이번 협업은 올리브영과 워너브러더스 글로벌 컨슈머 프로덕트가 공동으로 진행하는 해리포터 IP 캠페인의 일환이다.웰라쥬는 해리포터 세계관에서 자신을 보호하는 마법인 '패트로",
-   "published": "2026-12-24T19:12:32+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.54,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "TBS FM, 크리스마스 캐럴 24시간 연속 방송",
-   "url": "https://zdnet.co.kr/view/?no=20261224190405",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]서울특별시 미디어재단 TBS가 크리스마스이브부터 성탄절까지 24시간 내내 캐럴을 들려준다.TBS는 24일 오후 6시부터 25일 오후 6시까지 ‘TBS FM 특별기획 크리스마스 캐럴 24시간 릴레이 방송’을 진행한다고 밝혔다.TBS FM DJ 11명이 릴레이로 참여해 전통 캐럴과 클래식, 오케스트라 연주곡을 비롯해 해외 골든팝과 국내 포크·가요, 재즈, 크로스오버 등 다양한 장르",
-   "published": "2026-12-24T19:04:05+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.51,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "중앙일보, 다우·CJ 품으로...이석준·허흥범 대표 선임",
-   "url": "https://zdnet.co.kr/view/?no=20261224190125",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]중앙일보가 다우·CJ 컨소시엄의 인수대금 납입을 마치고 새 경영진 체제로 출범했다. 채권단 공동관리(워크아웃)에서도 벗어났다.중앙일보는 24일 이사회를 열고 이석준 CJ그룹 미디어경쟁력강화추진단장을 사업부문대표 겸 발행인으로, 허흥범 키다리스튜디오 대표를 경영기획부문대표 겸 인쇄인으로 각각 선임했다.임상엽 부사장과 유창재 부사장도 이사진에 새롭게 합류했다.이석준 대표는 기획재정",
-   "published": "2026-12-24T19:01:25+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.51,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "OTT모아, 올해 최다 시청 중드 ‘옥점추·야구골두’ 메이킹 공개",
-   "url": "https://zdnet.co.kr/view/?no=20261224185801",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]중화권 콘텐츠 전문 OTT 모아(MOA)가 올해 누적 조회수 1·2위를 기록한 중국 드라마 ‘옥점추’와 ‘야구골두’의 스페셜 메이킹 영상을 공개한다.모아는 연말연시 이용자 감사 이벤트 ‘MOA Holiday’를 내년 1월23일까지 진행한다고 밝혔다.스페셜 메이킹 영상에는 두 작품의 촬영 현장과 본편에서 볼 수 없었던 제작 뒷이야기를 담았다.이벤트 기간 유료 이용권을 신규 결제하",
-   "published": "2026-12-24T18:58:01+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.5,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "[인사] 방송미디어통신위원회",
-   "url": "https://zdnet.co.kr/view/?no=20261224185419",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]◇과장급 전보▲ 편성평가정책과장 심아미◇인사교류(파견)▲ 개인정보보호위원회 분쟁조정과장 김영주",
-   "published": "2026-12-24T18:54:19+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.49,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "\"AI와 테크예술이 만났다\"...'AICON SEOUL' 31일 개최",
-   "url": "https://zdnet.co.kr/view/?no=20261224184337",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]‘전 세계 최초·최대 규모의 인플루언서 박람회’를 표방한 '2026 서울콘(SEOULCON)'의 AI 특화 프로그램 'AICON SEOUL'이 오는 31일 오전 11시 30분부터 오후 3시까지 서울 동대문디자인플라자(DDP) 컨퍼런스 홀에서 열린다.'AICON SEOUL'은 이번 행사 주제를 ‘42 Society: Beyond AI, Toward Humanity(AI를 넘어 인",
-   "published": "2026-12-24T18:43:37+09:00",
+   "title": "AI가 키운 메모리 슈퍼사이클…\"내년에도 DRAM 중심 호황\"",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zUDVlamFVVzlrNFVDMllwZm93bHVCeWptVHBKNXhaZnRGQ0VrZ2xCbTA4eDAwWFVySkdOeVJXY1l2ZHFwMElkN3hhTVNjLVNrSFM1OERvSHNTUEpaVUFZZkpYN1NKYVFHWHc?oc=5",
+   "source": "중기이코노미",
+   "summary": "AI가 키운 메모리 슈퍼사이클…\"내년에도 DRAM 중심 호황\" 중기이코노미",
+   "published": "2026-12-24T13:20:46+09:00",
    "date": "2026-12-24",
    "tags": [
     "memory"
    ],
    "samsung": false,
-   "score": 3.46,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "KISIA-KAMPA, 제조보안 생태계 구축 '맞손'",
-   "url": "https://zdnet.co.kr/view/?no=20261224181232",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]정보보호업계와 자율제조플랫폼업계가 제조보안 전문기업과 제조현장 수요를 연결해 솔루션 개발과 사업화를 추진한다한국정보보호산업협회(KISIA)는 한국자율제조플랫폼협회(KAMPA)와 제조산업의 보안 강화 및 제조보안 솔루션 개발·보급확산을 위한 업무협약(MOU)을 체결했다고 24일 밝혔다.이들은 협약을 바탕으로 제조산업 정보보안 및 OT 보안 강화를 위한 공동 기술개발과 사업 발굴에",
-   "published": "2026-12-24T18:17:20+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.39,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "한국게임미디어협회, '타래:언바운드' 개발사 바운더리에 게임오브지스타 트로피 전달",
-   "url": "https://zdnet.co.kr/view/?no=20261224180536",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]한국게임미디어협회(KGMA, 회장 이택수)와 한국게임기자클럽(KGRC)은 ‘게임 오브 지스타 2026(Game Of G-STAR 2026)’에 선정된 ‘타래: 언바운드’ 개발사 바운더리에 트로피를 전달했다고 24일 밝혔다.지난 23일 바운더리에서 진행된 수여식에는 한국게임미디어협회 이택수 회장과 바운더리 구인영 대표 등이 참석했다.‘게임 오브 지스타’는 지스타 B2C 출품작 중",
-   "published": "2026-12-24T18:05:42+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.35,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "정부, 14차 석유 최고가격 동결…정유사 3분기 손실보전금 1조78억원",
-   "url": "https://www.etnews.com/20261224000189",
-   "source": "전자신문",
-   "summary": "정부가 14차 석유 최고가격을 기존과 같은 수준으로 동결했다. 국제유가와 석유제품 가격이 안정세를 보이는 가운데 최고가격제의 단계적 정상화도 검토한다. 산업통상부는 오는 25일 0시부터 적용되는 14차 석유 최고가격을 13차와 동일하게 유지한다고 밝혔다. 이에 따라 리터당 최고가격은 휘발유 1724원, 경유 1713원, 등유 1320원이다. 적용 기간은 향후 2주간이다. 최근 중동 지역 긴장",
-   "published": "2026-12-24T18:00:00+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.34,
-   "feed": "전자신문"
-  },
-  {
-   "title": "정부, 14차 석유최고가격 동결…1리터당 휘발유 1724원, 경유 1713원",
-   "url": "https://zdnet.co.kr/view/?no=20261224160819",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]산업통상부는 25일 0시부터 적용될 14차 석유 최고가격을 기존 13차 최고가격으로 동결한다고 밝혔다. 14차 최고가격은 1리터당 휘발유 1724원, 경유 1713원, 등유 1320원이다.산업부 관계자는 “최근 호르무즈 해협 인근 선박 피격, 후티 반군의 사우디 항만시설 공격 등 중동 지역 긴장이 지속함에도 국제유가는 13차 최고가격 결정 시기인 12월 초와 유사한 배럴당 90",
-   "published": "2026-12-24T18:00:04+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.34,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "금보원, '금융보안 수준 진단' 확대...프레임워크 고도화",
-   "url": "https://zdnet.co.kr/view/?no=20261224174754",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]금융보안원이 AI 시대에 맞춰 자체 개발한 ‘금융보안 수준진단 프레임워크’를 고도화한다. 은행 등 금융회사가 위험평가에 기반한 자율적 보안체계를 갖출 수 있게 돕기 위해서다.최근 AI 활용 확대와 보안위협 고도화, 망분리 규제 개선 등으로 금융환경이 급변하고 있어, 금융회사가 자사의 업무 환경에 맞는 보안대책을 스스로 마련하고 이행하는 역량이 한층 중요해졌다.24일 금보원에 따",
-   "published": "2026-12-24T17:47:54+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.3,
-   "feed": "ZDNet Korea"
+   "score": 4.0,
+   "feed": "D램·낸드"
   },
   {
    "title": "나는 ASML을 지지한다",
@@ -1052,22 +1600,8 @@
     "equip"
    ],
    "samsung": false,
-   "score": 3.26,
+   "score": 2.0,
    "feed": "장비·소재"
-  },
-  {
-   "title": "미트박스, AI 영업사원 서비스 확대…대화로 축산물 주문·결제",
-   "url": "https://zdnet.co.kr/view/?no=20261224170554",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]축산물 유통 플랫폼 미트박스가 인공지능(AI)을 활용해 식당과 정육점 등 사업자 고객의 상품 구매 편의성을 높인다.미트박스글로벌은 AI 기반 영업사원 서비스 ‘AI.M(에임)’을 전체 회원 대상으로 제공한다고 24일 밝혔다.에임은 미트박스가 축적한 축산물 거래 데이터를 바탕으로 상품 검색부터 시세 조회, 가격 비교, 주문 및 결제까지 대화형으로 지원하는 서비스다.이용자가 미트박",
-   "published": "2026-12-24T17:24:52+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.24,
-   "feed": "ZDNet Korea"
   },
   {
    "title": "[한눈에 보는 Weekly 기업 소식] ASML, 대중국 규제 변수에도 2027년 액침 DUV 생산능력 30% 확대",
@@ -1081,317 +1615,8 @@
     "market"
    ],
    "samsung": false,
-   "score": 3.2,
+   "score": 2.0,
    "feed": "장비·소재"
-  },
-  {
-   "title": "국민 내비 티맵, 골드만삭스 품으로...6000억원에 경영권 인수",
-   "url": "https://zdnet.co.kr/view/?no=20261224170634",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]글로벌 투자회사 골드만삭스가 국내 내비게이션 시장 1위 사업자 티맵모빌리티를 약 6000억원에 인수한다.티맵모빌리티는 최대주주가 SK스퀘어에서 골드만삭스로 변경될 예정이라고 24일 밝혔다. 지분 100% 기준 기업가치는 약 7300억원으로 평가됐다.경영권 매각은 SK스퀘어가 기존 재무적투자자(FI)의 지분을 사들인 뒤 골드만삭스에 넘기는 방식으로 진행된다.우선 SK스퀘어는 어펄",
-   "published": "2026-12-24T17:06:34+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.19,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "리디, 하루 거래액 59억원 역대 최대…팬덤 소비 효과",
-   "url": "https://zdnet.co.kr/view/?no=20261224170017",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]리디가 인기 지식재산권(IP)과 독점 콘텐츠를 앞세워 하루 거래액 최고 기록을 새로 썼다. 애니메이션 흥행이 원작 만화 구매로 이어지고 특정 작가의 작품을 연이어 소비하는 팬덤이 형성되면서 거래액 증가를 이끌었다.리디는 지난 18일 하루 거래액이 약 59억원으로 서비스 시작 이후 최대치를 기록했다고 24일 밝혔다.리디는 올해 글로벌 인기 IP와 유명 작가의 독점 작품을 확보하는",
-   "published": "2026-12-24T17:00:17+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.17,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "배정효 ESS산업진흥회장 \"ESS 연계 재생에너지 입찰제 시행돼야\"",
-   "url": "https://zdnet.co.kr/view/?no=20261224163716",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]배정효 ESS산업진흥회장이 ESS 연계 재생에너지 입찰제 시행이 늦어지고 있다며, 조속한 시행을 촉구했다. 배 회장은 24일 신년사에서 \"현재 국내에는 40GW의 재생에너지가 운영되고 있는데, 2030년까지 단 4년 동안 신규 60GW의 재생에너지 설치를 목표로 하고 있다\"며 \"2040년까지 석탄과 가스 발전량 3분의 2를 줄여야 하기 때문\"이라고 언급했다.이어 \"줄어드는 발전",
-   "published": "2026-12-24T16:57:22+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.16,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "시큐아이, 노사문화 유공 국무총리 표창 수상",
-   "url": "https://zdnet.co.kr/view/?no=20261224164231",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]시큐아이(대표 정삼용)가 지난 23일 서울 영등포구 중소기업중앙회에서 고용노동부 주최로 열린 '2026년도 노사문화 유공 정부포상 수여식'에서 국무총리 표창을 받았다.노사문화 유공 표창은 노사 상생협력, 좋은 일자리 창출, 차별 없는 일터 조성, 일·생활 균형 실현에 기여한 유공자에게 수여한다.수상자인 시큐아이 김태욱 People팀장(상무)은 입사 후 10년간 인사·노무 업무를",
-   "published": "2026-12-24T16:42:31+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "equip",
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.12,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "SK하이닉스, 강남 옛 르메르디앙호텔 부지 매입…서울 신사옥 건립 추진",
-   "url": "https://zdnet.co.kr/view/?no=20261224163746",
-   "source": "ZDNet Korea",
-   "summary": "[지디넷코리아]SK하이닉스가 업무 거점 확보를 위해 서울 강남구 옛 르메르디앙호텔 부지를 매입해 신사옥을 건립한다. 24일 업계에 따르면 SK하이닉스는 전날 해당 부지 매매계약을 체결한 것으로 알려졌다. 정확한 매입 가격은 공개되지 않았다. 서울 지하철 9호선 신논현역과 언주역 사이에 위치한 이 부지의 대지 면적은 1만362.8㎡(약 3135평) 규모다.현재 SK하이닉스 본사는 경기도 이천에",
-   "published": "2026-12-24T16:40:45+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "memory"
-   ],
-   "samsung": false,
-   "score": 3.12,
-   "feed": "ZDNet Korea"
-  },
-  {
-   "title": "“239년 만에 크리스마스 이브 선물”… 오늘 밤 슈퍼문 뜬다",
-   "url": "https://www.etnews.com/20261224000183",
-   "source": "전자신문",
-   "summary": "크리스마스이브인 24일 밤 올해 가장 크고 밝은 보름달인 '슈퍼문'이 밤하늘을 수놓는다. 이브에 뜨는 보름달을 기준으로는 239년 만에 지구와 가장 가까워지는 것으로, 좀처럼 보기 어려운 특별한 천문현상이다. 미국 경제전문매체 포브스와 과학 전문매체 IFLScience 등에 따르면 이날 보름달은 지난 2018년 1월 이후 지구와 가장 가까운 보름달이자 1787년 이후 가장 큰 크리스마스이브 ",
-   "published": "2026-12-24T16:30:00+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.09,
-   "feed": "전자신문"
-  },
-  {
-   "title": "골드만삭스, 티맵모빌리티 6000억원에 인수",
-   "url": "https://www.etnews.com/20261224000192",
-   "source": "전자신문",
-   "summary": "글로벌 투자회사 골드만삭스가 티맵모빌리티의 최대 주주로 올라선다. 기존 최대 주주였던 SK스퀘어는 2대 주주로 남아 전략적 협업을 지속하기로 했다. 티맵모빌리티는 골드만삭스로 최대 주주가 변경될 예정이라고 24일 밝혔다. 글드만삭스는 6000억원을 투자해 티맵모빌리티 지분 81.5%를 확대하게 된다. 티맵모빌리티 지분 구조는 골드만삭스 81.5%, SK스퀘어 10%, KB국민은행 7.1% 등",
-   "published": "2026-12-24T16:29:56+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.09,
-   "feed": "전자신문"
-  },
-  {
-   "title": "딜리버드코리아, 내년 역직구 시장 'AI 쇼핑·판매처 다변화' 주목",
-   "url": "https://www.etnews.com/20261224000187",
-   "source": "전자신문",
-   "summary": "내년 역직구 시장에서 인공지능(AI)을 활용한 쇼핑이 확산하고 한국 상품의 해외 판매 시장이 다변화할 것이라는 전망이 나왔다. 딜리버드코리아는 국내외 통계와 자사 거래 데이터를 분석해 2027년 역직구 시장 핵심 키워드로 'N.E.O.N.'을 선정했다고 24일 밝혔다. N.E.O.N.은 △한국 상품 수요 확대(New Demand for K-Products) △AI 쇼핑 확산(Evolving ",
-   "published": "2026-12-24T16:23:40+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.07,
-   "feed": "전자신문"
-  },
-  {
-   "title": "최태원 SK 회장, 노소영에 재산분할금 9440억원 전액 지급…9년 소송 마무리",
-   "url": "https://www.etnews.com/20261224000184",
-   "source": "전자신문",
-   "summary": "최태원 SK그룹 회장이 노소영 아트센터 나비 관장에게 재산분할금 9440억원을 전액 지급했다. 대법원 판결 당일 지급을 완료하면서 9년 넘게 이어진 재산분할 소송도 마무리됐다. 24일 SK그룹에 따르면 최 회장은 이날 오전 대법원 재상고심 선고 직후 노 관장에게 재산분할금 9440억원을 현금으로 지급했다. 당초 최 회장은 판결 확정 다음 날인 25일부터 완납일까지 연 5%의 지연이자를 부담해",
-   "published": "2026-12-24T16:16:07+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.05,
-   "feed": "전자신문"
-  },
-  {
-   "title": "코스피 폭락은 남의 나라 일…아시아 증시서 '수수료 장사로 25조' 배불린 월가",
-   "url": "https://www.etnews.com/20261224000180",
-   "source": "전자신문",
-   "summary": "인공지능(AI) 투자 열풍으로 아시아 증시가 급등하면서 미국 월가 대형 투자은행(IB)들이 막대한 수익을 올렸다. 한국과 대만, 일본 등으로 글로벌 헤지펀드 자금이 몰리면서 주식 거래와 자금 조달을 지원하는 프라임 브로커리지 사업이 급성장했다. 연합뉴스에 따르면 23일(현지시간) 월스트리트저널(WSJ)은 영국 금융 리서치업체 크리실 코얼리션 그리니치가 글로벌 은행 50여곳의 매출을 분석한 결",
-   "published": "2026-12-24T16:04:45+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 3.02,
-   "feed": "전자신문"
-  },
-  {
-   "title": "“아픈 아들, 주 80시간 일하다 치료도 못 받아”…美 유족, 스페이스X에 소송",
-   "url": "https://www.etnews.com/20261224000170",
-   "source": "전자신문",
-   "summary": "일론 머스크가 이끄는 미국 우주기업 스페이스X에서 근무하던 20대 직원이 숨진 가운데 유족이 회사를 상대로 소송을 제기했다. 유족은 회사 측이 아들의 지병을 알고도 장시간 근무를 요구해 제대로 된 치료를 받지 못하게 했다고 주장했다. 23일(현지시간) 미국 NBC방송·뉴욕포스트 등에 따르면 스페이스X 직원이었던 일라이저 데일 바클레이(24)의 어머니 셰릴 르네 더킷은 최근 스페이스X를 상대로",
-   "published": "2026-12-24T15:38:59+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.95,
-   "feed": "전자신문"
-  },
-  {
-   "title": "“살 빼려고 마운자로 맞는데 줄서는 뷔페”…무제한인데 양보다 질?",
-   "url": "https://www.etnews.com/20261224000168",
-   "source": "전자신문",
-   "summary": "마운자로와 위고비 등 글루카곤 유사 펩타이드(GLP-1) 계열 비만치료제가 확산하면서 식사량을 줄이는 소비자가 늘고 있지만, 호텔과 외식업계의 무제한 뷔페는 오히려 호황을 누리고 있다. 식욕이 줄어든 소비자들이 음식의 양보다 품질을 중시하고, 적은 양으로 다양한 고급 메뉴를 즐기려는 수요가 늘고 있기 때문이다. 24일 KB금융지주 경영연구소가 지난 10월 발표한 '2026 한국 웰니스 보고서",
-   "published": "2026-12-24T15:35:08+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.93,
-   "feed": "전자신문"
-  },
-  {
-   "title": "李대통령 “공공기관 이전, 개별 이해관계 넘어 국가 균형발전 동참해야”",
-   "url": "https://www.etnews.com/20261224000161",
-   "source": "전자신문",
-   "summary": "이재명 대통령이 정부의 2차 공공기관 지방 이전 계획에 반발하는 일부 기관을 향해 국가 균형발전이라는 시대적 과제에 동참할 것을 촉구했다. 기관의 독립성은 소재지가 아닌 법률과 제도로 보장되는 것이라며 이전 필요성을 강조했다. 이 대통령은 24일 청와대에서 주재한 수석보좌관회의에서 “모든 공공기관은 국가 균형발전이라는 시대적 과제의 실현에 책임 있는 자세로 동참해달라”고 밝혔다. 이 대통령은",
-   "published": "2026-12-24T15:01:43+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "equip"
-   ],
-   "samsung": false,
-   "score": 2.84,
-   "feed": "전자신문"
-  },
-  {
-   "title": "트럼프 코인 사업서 발 뺀 UAE 왕족…美 민주당 조사 앞두고 지분 기부",
-   "url": "https://www.etnews.com/20261224000151",
-   "source": "전자신문",
-   "summary": "아랍에미리트(UAE) 왕족이 도널드 트럼프 미국 대통령 일가의 가상자산 사업에서 손을 뗐다. 내년 미국 의회 주도권을 쥐게 될 민주당이 투자 경위를 조사하겠다고 예고한 가운데 나온 결정이다. 23일(현지시간) 월스트리트저널(WSJ)에 따르면 UAE 대통령의 동생이자 왕족인 셰이크 타흐눈 빈 자이드 알나흐얀 UAE 국가안보보좌관이 지원하는 투자회사가 가상자산업체 월드리버티파이낸셜(WLF)의 지",
-   "published": "2026-12-24T13:52:23+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.65,
-   "feed": "전자신문"
-  },
-  {
-   "title": "정점식 “대학생들 요구 수용 첫걸음은 대법원장 탄핵 철회…여야 합의로 철회하자”",
-   "url": "https://www.etnews.com/20261224000143",
-   "source": "전자신문",
-   "summary": "정점식 국민의힘 원내대표는 24일 조희대 대법원장 탄핵소추에 반대하는 대학생들의 대규모 집회와 관련해 더불어민주당에 “여야 합의로 탄핵소추안을 철회하자”고 촉구했다. 정 원내대표는 이날 오전 국회에서 기자간담회를 열고 “어제 시대의 양심이 횃불을 들고 국회로 걸어왔다”며 “어제 우리 청년들이 보여준 용기와 열정이야말로 대한민국 미래를 위한 최고의 크리스마스 선물이었다”고 밝혔다. 정 원내대표",
-   "published": "2026-12-24T13:25:57+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.58,
-   "feed": "전자신문"
-  },
-  {
-   "title": "안성탕면에 죽순을 넣었더니…“품절” 대만서 난리난 레시피",
-   "url": "https://www.etnews.com/20261224000109",
-   "source": "전자신문",
-   "summary": "농심 안성탕면이 죽순 통조림을 넣어 끓이는 이색 조리법으로 대만에서 인기를 끌고 있다. 사회관계망서비스(SNS)를 중심으로 조리법이 확산하면서 현지 일부 마트에서는 안성탕면과 죽순 통조림이 품절되는 일까지 벌어졌다. 최근 대만 둥썬뉴스와 TVBS 등 현지 매체에 따르면 대만 SNS에서 농심 안성탕면과 죽순 통조림을 조합한 조리법이 화제다. 유행은 한 대만 네티즌이 SNS 스레드에 올린 게시물",
-   "published": "2026-12-24T12:44:03+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.46,
-   "feed": "전자신문"
-  },
-  {
-   "title": "은행연합회, 대출모집인 조회 시스템 침해…5만9000여명 개인정보 유출",
-   "url": "https://www.etnews.com/20261224000100",
-   "source": "전자신문",
-   "summary": "은행 등 금융권 해킹 사고가 잇따르는 가운데 은행연합회에서도 5만9000여명의 개인정보가 유출됐다. 연합회는 관계기관에 사고를 신고하고, 대상 대출모집인에게 개별 통지했다. 연합회는 22일 오전 보안관제 시스템에서 이상 징후를 인지해 조회 시스템의 개인정보 유출을 파악했다. 이후 공격에 사용된 인터넷프로토콜(IP) 접속을 차단했다. 유출 항목은 성명, 주민등록번호, 휴대전화번호, 대출모집인 ",
-   "published": "2026-12-24T12:30:56+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.42,
-   "feed": "전자신문"
-  },
-  {
-   "title": "상급종합병원 47곳 중 5곳 물갈이…강원 영동은 '제로'",
-   "url": "https://www.etnews.com/20261224000083",
-   "source": "전자신문",
-   "summary": "정부가 지역 간 의료격차를 해소하기 위해 상급종합병원 진료권역을 세분화하면서 경기 북부와 제주 지역에 첫 상급종합병원이 지정됐다. 반면 강원 영동지역은 유일한 상급종합병원인 강릉아산병원이 재지정에서 탈락하면서 내년부터 상급종합병원이 한 곳도 없게 됐다. 보건복지부는 내년 1월부터 2029년 12월까지 3년간 운영할 제6기 상급종합병원으로 47곳을 지정했다고 24일 밝혔다. 63곳이 신청해 기",
-   "published": "2026-12-24T11:54:18+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.32,
-   "feed": "전자신문"
-  },
-  {
-   "title": "올트먼 오픈AI CEO “AI 지능 제한해야”…美 연방 감독기구 제안",
-   "url": "https://www.etnews.com/20261224000076",
-   "source": "전자신문",
-   "summary": "샘 올트먼 오픈AI 최고경영자(CEO)가 인간이 미래에 대한 통제권을 유지하려면 인공지능(AI) 지능 수준에 상한선을 설정해야 한다고 제언했다. AI가 일부 영역에서는 이미 인간의 지능을 뛰어넘었다며 미국 연방정부 차원에서 AI 기술·모델·서비스를 관리·감독할 AI 감독기관 신설을 제안했다. 올트먼 CEO는 23일(현지시간) 소셜서비스(SNS)에 “지금은 AI에 있어 시급한 시점. AI 모델",
-   "published": "2026-12-24T11:24:15+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.24,
-   "feed": "전자신문"
-  },
-  {
-   "title": "성수동 샤퀴테리의 대중화…이마트 노브랜드, 세스크멘슬과 맞손",
-   "url": "https://www.etnews.com/20261224000072",
-   "source": "전자신문",
-   "summary": "이마트는 자체상품(PB) 노브랜드가 서울 성수동 육가공 전문 브랜드 '세스크멘슬(Xesx menzl)'과 협업해 샤퀴테리를 활용한 스낵과 간편식 등 7종을 출시했다고 24일 밝혔다. 샤퀴테리는 육류를 염장·숙성·훈연·건조 등의 방식으로 가공한 식품을 통칭하는 프랑스어다. 잠봉, 살라미, 하몽 등이 대표적이다. 세스크멘슬은 김정현 셰프가 유럽 각지에서 발굴한 샤퀴테리를 현대적으로 재해석해 선보",
-   "published": "2026-12-24T11:10:42+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.2,
-   "feed": "전자신문"
-  },
-  {
-   "title": "트럼프, 미·중 무역휴전 연장…블랙웰은 미국이 보유",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuTzlKb1R2X2VkbUFlc19MSjBDd2JEamR0M1BpWFB6WEtON1d6YlR2U2dLLWFWUnEwTkhjRkc1YldwcjRGVWtLR04tZFUwa25wQ01rVi1TWldVWkltTjBuMk1ubFViOU0w?oc=5",
-   "source": "자본시장뉴스",
-   "summary": "트럼프, 미·중 무역휴전 연장…블랙웰은 미국이 보유 자본시장뉴스",
-   "published": "2026-12-24T10:41:49+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.12,
-   "feed": "산업·정책"
-  },
-  {
-   "title": "대법, “최태원, 노소영에 9440억원 현금 지급” 확정",
-   "url": "https://www.etnews.com/20261224000051",
-   "source": "전자신문",
-   "summary": "최태원 SK그룹 회장과 노소영 아트센터 나비 관장의 재산분할 소송이 마무리됐다. 대법원 2부(주심 김성수 대법관)는 24일 최 회장과 노 관장의 재산분할 소송 재상고심에서 최 회장의 재상고를 기각했다. 이에 최 회장이 노 관장에게 재산분할금 9440억원을 현금으로 지급해야 한다는 파기환송심 판결이 그대로 확정됐다. 이에 따라 최 회장은 확정 다음 날인 25일부터 지급을 완료할 때까지 연 5%",
-   "published": "2026-12-24T10:33:03+09:00",
-   "date": "2026-12-24",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 2.1,
-   "feed": "전자신문"
   },
   {
    "title": "美 반도체 통제법에 ASML 등 타격… EU-日 “주권 침해” 동시 반발",
@@ -1413,6 +1638,20 @@
    "source": "투데이신문",
    "summary": "[美 의존 보고서③] 관세 합의에도 끝나지 않은 통상 압박…대미투자·현지생산 부담↑ 투데이신문",
    "published": "2026-12-24T09:36:48+09:00",
+   "date": "2026-12-24",
+   "tags": [
+    "market"
+   ],
+   "samsung": false,
+   "score": 2.0,
+   "feed": "산업·정책"
+  },
+  {
+   "title": "트럼프, 미·중 무역휴전 연장…블랙웰은 미국이 보유",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuTzlKb1R2X2VkbUFlc19MSjBDd2JEamR0M1BpWFB6WEtON1d6YlR2U2dLLWFWUnEwTkhjRkc1YldwcjRGVWtLR04tZFUwa25wQ01rVi1TWldVWkltTjBuMk1ubFViOU0w?oc=5",
+   "source": "자본시장뉴스",
+   "summary": "트럼프, 미·중 무역휴전 연장…블랙웰은 미국이 보유 자본시장뉴스",
+   "published": "2026-12-24T10:41:49+09:00",
    "date": "2026-12-24",
    "tags": [
     "market"
@@ -1654,6 +1893,20 @@
    "feed": "삼성 파운드리"
   },
   {
+   "title": "[마켓 인사이트] 美 AI 반도체 수출통제, ‘탈엔비디아’ 앞당기나…삼성전자 180조 투자의 의미",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JY2NNeENLaGNBb3Q1R0RDTEpfNzZUTURuUmZXaGR3ZDJVQ1BET0VDUEdraEVYbUhvbzB6NGJJLUxSWkNfRTZtLVZHOUpmTU1sM2puOEJnM0VkVmE2M0ttMko1QkNaWDhXV2dWeldWTQ?oc=5",
+   "source": "리더스팩트",
+   "summary": "[마켓 인사이트] 美 AI 반도체 수출통제, ‘탈엔비디아’ 앞당기나…삼성전자 180조 투자의 의미 리더스팩트",
+   "published": "2026-12-23T10:00:00+09:00",
+   "date": "2026-12-23",
+   "tags": [
+    "market"
+   ],
+   "samsung": true,
+   "score": 10.0,
+   "feed": "삼성 파운드리"
+  },
+  {
    "title": "삼성전자, 글로벌 전략회의 돌입…HBM 증산·비메모리 경쟁력 강화에 방점",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vS05UUE93R3k0M3hJSUc2ZUJqTFByblFZT0R6anE3VGVZd3JvQlByNVU2RHdUekNaMlhEcWlDLVVHTklKcW5kRHVZZVZvaDNYU1JqWHc0N3BocEpwVjk1VmpZT2s2bVk4OEtySmZ6WQ?oc=5",
    "source": "m.ajuabc.co.kr",
@@ -1770,32 +2023,18 @@
    "feed": "삼성 파운드리"
   },
   {
-   "title": "HBM 호황에 안주해선 안 된다…삼성·SK의 다음 승부처는",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsdjI3TVotMkxjeVFXcGRMQVNJQjEyY3RsWFFFTUJESHh0NXFmbm9Ca1BRSFQ0XzcxWEJka3BoWjMwVUxTamt2dk53YlNSR2IyMlI3SklXU3dDT1prVXhSY1BhNW52YmdvdEE00gFvQVVfeXFMT0Q2U3ZZMjlYcEEydTVnbGEzVXhidG5WRm11LXltNHQtWUJtTnBhRG1FcWs2T1VzOG1EZVV3X2VTYVZPTGZ3WFM0d2tubDZVMng4dlItZ3ZFemtuYktJdnlkTUNBUzVCUTNTOE1RX0RF?oc=5",
-   "source": "한스경제",
-   "summary": "HBM 호황에 안주해선 안 된다…삼성·SK의 다음 승부처는 한스경제",
-   "published": "2026-12-23T10:02:13+09:00",
+   "title": "전영현 삼성전자 반도체 '턴키' 전략 시험대, 브로드컴 AI 칩 패키징 검증 통과가 관건",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1OX2t3UFZzTDJTRmhPSEs1c0pOYUNDRUZLeTZhU0g3eTByRllRUzFBN1Zvb2N4Znp4bkhVOWZ2aHF5SlRma1FfNmFUZ2U3SEJnbjBncDBZRVVOajQ0UHRzOU5WTjh2OEloQnZuOGdjelFDN0U?oc=5",
+   "source": "비즈니스포스트",
+   "summary": "전영현 삼성전자 반도체 '턴키' 전략 시험대, 브로드컴 AI 칩 패키징 검증 통과가 관건 비즈니스포스트",
+   "published": "2026-12-23T15:37:39+09:00",
    "date": "2026-12-23",
    "tags": [
-    "memory"
+    "pkg"
    ],
    "samsung": true,
    "score": 8.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "[마켓 인사이트] 美 AI 반도체 수출통제, ‘탈엔비디아’ 앞당기나…삼성전자 180조 투자의 의미",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JY2NNeENLaGNBb3Q1R0RDTEpfNzZUTURuUmZXaGR3ZDJVQ1BET0VDUEdraEVYbUhvbzB6NGJJLUxSWkNfRTZtLVZHOUpmTU1sM2puOEJnM0VkVmE2M0ttMko1QkNaWDhXV2dWeldWTQ?oc=5",
-   "source": "리더스팩트",
-   "summary": "[마켓 인사이트] 美 AI 반도체 수출통제, ‘탈엔비디아’ 앞당기나…삼성전자 180조 투자의 의미 리더스팩트",
-   "published": "2026-12-23T10:00:00+09:00",
-   "date": "2026-12-23",
-   "tags": [
-    "market"
-   ],
-   "samsung": true,
-   "score": 8.0,
-   "feed": "테일러 팹"
+   "feed": "TSMC"
   },
   {
    "title": "Samsung unveils flagship 2nm Exynos 2700 chip: Significant CPU, graphics and AI gains without LPDDR6 support - Root-Nation.com",
@@ -1818,6 +2057,20 @@
    "source": "SamMobile",
    "summary": "Galaxy S27's Exynos 2700 chip goes official with up to 33% more powerful GPU SamMobile",
    "published": "2026-12-23T11:01:00+09:00",
+   "date": "2026-12-23",
+   "tags": [
+    "market"
+   ],
+   "samsung": true,
+   "score": 8.0,
+   "feed": "Foundry EN"
+  },
+  {
+   "title": "Samsung Exynos 2700 vs Snapdragon: Heat Is the Real Test",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ2x1QnhXeTFrcUdLb001dDkzZk5tN0NDSDdTaEY2c1Q0ZUlSckcyZUNMQktxdFA3SV8tMWpmNU16WG9TaHpYR0ZtVmM5eW1PRnVwcTRvMW9ZaVNrUW80SkFqNUxIYkszR0poZGd1Z2ZfN3dVQnotV1hpSTgwdnpvRmJGRk0xdUpnX09nWUNjWTdHOS1UbmtnMQ?oc=5",
+   "source": "Gadget Hacks",
+   "summary": "Samsung Exynos 2700 vs Snapdragon: Heat Is the Real Test Gadget Hacks",
+   "published": "2026-12-23T18:16:04+09:00",
    "date": "2026-12-23",
    "tags": [
     "market"
@@ -1955,18 +2208,19 @@
    "feed": "삼성전자 실적"
   },
   {
-   "title": "반도체는 100%, 가전은 12.5%…삼성전자 성과급 '극과 극'",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGclkwVENad3RIVktQUjVtVzg5Q2pISHJ6TXdyOFZCSGFCUGlteThvLWcyamxPS1ZPRkUzekNwcEpHZ3pZemsxT21hb2hfdWt6cTc2Zl9hZk1oUWdoXzVuTllkb3E5Y1nSAWpBVV95cUxOektmdVNRQ0xFU1h5S1E0TzJaaGo3ekdQRzkxNG1TeTR5RHpXWUhXdG5YblhqNlp4NVktTGxheHd1dXAxdXdyRmFuS0lrUVJSMGlYSmdtbDl1VnRKVUsxbHh6NHN1LXgwSkdB?oc=5",
-   "source": "센트럴경제",
-   "summary": "반도체는 100%, 가전은 12.5%…삼성전자 성과급 '극과 극' 센트럴경제",
-   "published": "2026-12-23T07:42:01+09:00",
+   "title": "수요 확보에도 공급난 겪는 인텔 파운드리…2027년 투자 성과 거둘까",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80aGxzR2d2bWUzY0FBb185OS1VRmZtRzVoTU9OdVQ5QWtqRE95VktXOGYzSFBQSFpMc2NqYVhlclZlTnZ1dEdtUXlGWElBdmZWcjVONzZ4ZXkwbVN1NkM4Y0hZbk56LTlWRVVr?oc=5",
+   "source": "데일리시사닷컴",
+   "summary": "수요 확보에도 공급난 겪는 인텔 파운드리…2027년 투자 성과 거둘까 데일리시사닷컴",
+   "published": "2026-12-23T12:23:20+09:00",
    "date": "2026-12-23",
    "tags": [
+    "foundry",
     "market"
    ],
-   "samsung": true,
-   "score": 8.0,
-   "feed": "삼성전자 실적"
+   "samsung": false,
+   "score": 7.0,
+   "feed": "TSMC"
   },
   {
    "title": "쿠키뉴스",
@@ -2054,20 +2308,6 @@
    "feed": "TSMC"
   },
   {
-   "title": "Three Things You'll Only Find at the DEEPX Booth at CES 2027",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM1NtUEhJd3FzX2dGck1YMHhFNWNFdTVtRjgtS1NHcTBwY2VaX1d4Q0diTlo3M0paZjlORHR1QlB1NzdpV0xadUR6U3djQlJJc0hGbkJxUjk5XzZVY3k3cTNvQW51eGljNldxNHhuMXNVSk03VzZLaEdXcDRaclRhM3piVUc0Y1V1TjJBQmxOZXoxbXNTWTA1VQ?oc=5",
-   "source": "Yahoo Finance",
-   "summary": "Three Things You'll Only Find at the DEEPX Booth at CES 2027 Yahoo Finance",
-   "published": "2026-12-23T01:00:00+09:00",
-   "date": "2026-12-23",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 4.0,
-   "feed": "Foundry EN"
-  },
-  {
    "title": "Motorola Unveils 'Signature 27' With Qualcomm's Top-Tier Chip, Bang & Olufsen Sound",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWQTVfdy1kc3VLRjdzTkl5UnRKS3pCbjdpVlpPRy1heUwySENVOTZSXzlmaGpQbHNpSi1OeWJha3djY3JTV2d4RUdOaFZLZ01OdnE5WjlfMUxOZjZ1ZGczb2dTX244S1ZrUDdoSFFNNFloNEp4cFE?oc=5",
    "source": "BigGo Finance",
@@ -2087,20 +2327,6 @@
    "source": "재경일보",
    "summary": "Codan shares climb as defence technology acquisitions draw market attention 재경일보",
    "published": "2026-12-23T19:13:08+09:00",
-   "date": "2026-12-23",
-   "tags": [
-    "market"
-   ],
-   "samsung": false,
-   "score": 4.0,
-   "feed": "Foundry EN"
-  },
-  {
-   "title": "Top 10 Semiconductor Companies 2026: NVIDIA Leads at $115.8B - TechnoSports Media Group",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1jQ2JSbFlLdzdfQ3dhQlJ3bkI1bVNrVVVWNnZPQzFzLWFCdlRpZnVtSm9KX1RBeXdtaldwMUpibC1janNaVHVuNWo3Y0dTcXVQV0pTNUIwUmRVRzJkQ185MDI2NTZLYUIxbDU2eEM3RW5BSjc3VFVrVTJJSQ?oc=5",
-   "source": "TechnoSports Media Group",
-   "summary": "Top 10 Semiconductor Companies 2026: NVIDIA Leads at $115.8B TechnoSports Media Group",
-   "published": "2026-12-23T07:35:45+09:00",
    "date": "2026-12-23",
    "tags": [
     "market"
@@ -2144,7 +2370,7 @@
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BamFzdmdHanp1RHVuVTEtUks1eldGWnZOQjlTWEpCUF90dkFNMmNGejhNWHdoYWk5S2lxeDAyZnFoSVc0enJXUmxZZjZGTnk2RkZUNWtWU1hTNDZQZ1E?oc=5",
    "source": "뉴스투데이",
    "summary": "[2026 전자 10대 뉴스] 반도체부터 로봇까지…AI가 바꾼 사업 지형도 뉴스투데이",
-   "published": "2026-12-23T15:49:00+09:00",
+   "published": "2026-12-23T06:29:51+09:00",
    "date": "2026-12-23",
    "tags": [
     "market"
@@ -2154,260 +2380,32 @@
    "feed": "삼성전자 실적"
   },
   {
-   "title": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9walhPdkY0d1Y4dFVqV1BjQU1KMExsTDhXSXp0NXhiUjVEZ0htbkJfanduRTAyZnJ6T1ZISm9NM0p2R1BJaHB5N1pqODlTeTlMQlVRTEZNUGh1SzlzTTZaTEYxTWF6b241Mmc?oc=5",
-   "source": "AI타임스",
-   "summary": "ETRI, 400억원 넘는 EUV 마스크 검사장비 가상 구현…AI 학습데이터 생성 AI타임스",
-   "published": "2026-12-23T15:50:00+09:00",
+   "title": "“반도체 부문 대박”…삼전 하반기 성과급 얼마나 받길래",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0bFV4UlN1X09yaG8zLTVXbktnd0tpVXBrOTlpLUFDdlF0UloyRlpVOGUzMkVLTUVPeG1HdEx1a2JmazQ4dFlGVFIxR0pldHVhX0JyenR3?oc=5",
+   "source": "매일경제",
+   "summary": "“반도체 부문 대박”…삼전 하반기 성과급 얼마나 받길래 매일경제",
+   "published": "2026-12-23T15:22:02+09:00",
    "date": "2026-12-23",
    "tags": [
-    "equip"
+    "market"
+   ],
+   "samsung": false,
+   "score": 4.0,
+   "feed": "삼성전자 실적"
+  },
+  {
+   "title": "다시 보는 중국의 반도체 굴기_02",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwRW5CTU1XcW9BckZHbGstNDlwY0xzNHhfN2wyYmJ1TzItdjVCVzBlLUNTSWZSUFVUdkEtWEttVV9pNTl6S01tRzQxQkNXaUdmMHhvQzRaV2lKQ2JfQ1JISW5Xemkya1RNZnlUdFJhZU10dw?oc=5",
+   "source": "포브스코리아",
+   "summary": "다시 보는 중국의 반도체 굴기_02 포브스코리아",
+   "published": "2026-12-23T17:00:00+09:00",
+   "date": "2026-12-23",
+   "tags": [
+    "market"
    ],
    "samsung": false,
    "score": 2.0,
    "feed": "장비·소재"
-  },
-  {
-   "title": "삼성전자, 딥엑스와 AI 반도체 협력 강화...2나노 파운드리 생태계 확대",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvM1A4QUxYT1FmSUZnUjVFYVZ4NTh6ZDIzS2ZZektFVEJ2NXpKcWdWemx6UDdOWVZpR0JDNWlaMGRKcnZMMFNwX0pSR3N4VW0tSTZXSjNia3ppSDdFTEk5QmlxRHNZT3c?oc=5",
-   "source": "M이코노미뉴스",
-   "summary": "삼성전자, 딥엑스와 AI 반도체 협력 강화...2나노 파운드리 생태계 확대 M이코노미뉴스",
-   "published": "2026-12-22T07:49:40+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "foundry"
-   ],
-   "samsung": true,
-   "score": 16.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "삼성전자, 딥엑스와 파운드리 협업 성공 사례로 게재…5나노 이어 2나노 동맹",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWktpbzZHOHZqR29ZXzN2c3JsNDRxWDd1d0tqUEtSM29VUnFxaGh0WnJiTnBTWWRWSDdRWkZfWW9ZTUZqWllrZUNyOXpyZ1NoNm1hTExkRmdidFRZU1BCRmRtTmdTLXZ6b00xZHgtNkdrWTRuRE00YklnZjIxYlRhYmRn0gGWAUFVX3lxTFA2b0lNa2FYWUlMZVVqVGNnSVhLS2RnR2VqRzA4WS1GUjBmN3hLWXJramcxbkZNUEVfenFxekV4ZmtsRHJxRzVWOHh4bS1VUk9TT1hwelVodFBlcW9SZUQwcUctZWd5bnIwTjVIeFF4bExKV1BWZG5DRlJkc056WlBIYkJYOEk2aXkyQ0ZmNmgzMzY5QVFSQQ?oc=5",
-   "source": "Chosunbiz",
-   "summary": "삼성전자, 딥엑스와 파운드리 협업 성공 사례로 게재…5나노 이어 2나노 동맹 Chosunbiz",
-   "published": "2026-12-22T11:26:00+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "foundry"
-   ],
-   "samsung": true,
-   "score": 16.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "[기업家] 삼성전자 ㉗ㅣ 딥엑스 협업 파운드리 성공 사례…내년 HBM 출하 1위 전망·텍사스 1330억달러 투자 확대",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJNUF3MDZaaFdoSUZ3Y0ZSUWRmc1k2dTlONWQ3a0xfRVlFa1pMTzlQTF9EWVhjTHhmOWhrbk1vSDdCa1Jpc0JYYzgzVENPM2kxQU1ZRUZodGQxdDJRZWotUHE3SUpBYjg?oc=5",
-   "source": "CBC뉴스",
-   "summary": "[기업家] 삼성전자 ㉗ㅣ 딥엑스 협업 파운드리 성공 사례…내년 HBM 출하 1위 전망·텍사스 1330억달러 투자 확대 CBC뉴스",
-   "published": "2026-12-22T11:08:12+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "foundry",
-    "memory",
-    "market"
-   ],
-   "samsung": true,
-   "score": 13.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "딥엑스·램버스·삼성 파운드리 3각 동맹…SAFE 생태계로 Edge AI 정조준",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YYXRzaDFyMkhVZm1KV1kxSDVKY2hDRHNNcFdTczRhR3ZhZDlwa1hDTlZQMnE4ZkU2T09LQTRsX2ctTl80R3YxU3pKZHdqWFFJNkltbzQ5cTktazdrYjhoUk5qMTRwa1hHdWZDbjNQS2lpclBI?oc=5",
-   "source": "파이낸셜포스트",
-   "summary": "딥엑스·램버스·삼성 파운드리 3각 동맹…SAFE 생태계로 Edge AI 정조준 파이낸셜포스트",
-   "published": "2026-12-22T08:08:09+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "foundry"
-   ],
-   "samsung": true,
-   "score": 11.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "\"누군 400만원, 누구는 50만원\"…삼성전자 성과급에 '현타'",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vcE1QNHhSamV5bmdSZVluUTE3VzBuVF90ZWF3d0xOT3pGV0gzZHFkbVZHc1A5N0t4eFV0ZmhlNmhOVDhmcTdUXzNLaVZwNjFFd3dEREFBNW9zUQ?oc=5",
-   "source": "한국경제",
-   "summary": "\"누군 400만원, 누구는 50만원\"…삼성전자 성과급에 '현타' 한국경제",
-   "published": "2026-12-22T17:09:03+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "market"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "[심층분석] \"반도체의 질주\"…삼성전자, 내년 메모리 시장서 선두 잡을까",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FeXQwbFpNX3dyZ2M0NTY5THkyUlVUcUNXNDh3bTNKQ2EtMnM2QzhRRWxHMF82ODJGOGVGb0MyNHhNREt6UkM5RWpwM2QzUFpjeVptYzRBZUNlR1JwMHdkSHV3dlVacWJWZUw5dg?oc=5",
-   "source": "굿모닝경제",
-   "summary": "[심층분석] \"반도체의 질주\"…삼성전자, 내년 메모리 시장서 선두 잡을까 굿모닝경제",
-   "published": "2026-12-22T06:30:00+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "memory",
-    "market"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "삼성전자 메모리, 하반기 성과급 100% 받는다…가전은 12.5%",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZThLRnNqT1JreG9EU3BlYjlja0UtbnBYM25JV3dCSG5xNVUyYVF3eHJ5cFpYZk55QzVYWmFrS0gzcEVuZ195MWVuOUtaR040dGNtMloxZE83OUhoNEk2cXgwZVlXOVJNWjFOaHp3Z2RFUVpOOVNSZ193bXdkeEpOWQ?oc=5",
-   "source": "이데일리",
-   "summary": "삼성전자 메모리, 하반기 성과급 100% 받는다…가전은 12.5% 이데일리",
-   "published": "2026-12-22T14:56:52+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "memory"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "삼성전자 하반기 성과급 희비...반도체 100%·모바일 25% 확정",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94Sl95UHRCNUM1dE5kZHlIR3Z3MFRDVHpXazVDR1VuQTMwNmZlSTNFcUlrTjVpUm9mZENQR3BtNTZYX29Fd1p3c0thb0s0ZC14QW00YlhIZlZYMVJ2?oc=5",
-   "source": "뉴스핌",
-   "summary": "삼성전자 하반기 성과급 희비...반도체 100%·모바일 25% 확정 뉴스핌",
-   "published": "2026-12-22T15:23:00+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "market"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "삼성전자, AI반도체 딥엑스와 협업 사례 소개",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nNXgyVG5NamwybFpVYTdJUk84OHlyMVBJUHZJYVY5M0V3NVlNdUIzbWNPcHc4UG5ETV9oZ01OYUlma0dkck5KZlFWbVM4TS1Icl9LdUY1c252c1BkeUdvT2pNbDFaYjhodDNwSGhrZWJEMFBU?oc=5",
-   "source": "부산일보",
-   "summary": "삼성전자, AI반도체 딥엑스와 협업 사례 소개 부산일보",
-   "published": "2026-12-22T10:10:26+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "market"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "삼성전자, DS 전략회의 임박…'HBM 주도권' 전략 점검한다",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRDZHWXBlYVI5SXQ3RGxIT2VUdmRpbXFkMVdNRExPZmZQQmJtaVdTOGNYZUExcmlTbFkxQmJTcnlOeEFiRU1uMFdqTDdaUWRlcmxOV0tGeV90ekkzLUFsdmk1bXV1VFpXNTRIMU9YYWFXT1EyNzRPMUFtSTFaNHNHTkxDTQ?oc=5",
-   "source": "글로벌이코노믹",
-   "summary": "삼성전자, DS 전략회의 임박…'HBM 주도권' 전략 점검한다 글로벌이코노믹",
-   "published": "2026-12-22T15:03:27+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "memory"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxV2R2aWVBckptWjhvS2JxcHZKcDc5aUJJZGtCRXR4QTJVTlFSc1FOREFqV1NzZ2Q5T2xFMzFnZFdtZjNXUEVSRXd3YzlMSmN5SWZzbmlyOHVBTE3SAWBBVV95cUxNQU0zNDdReW5tbDJUYlJyV0M1YUZydi11WFdrNHBQR1BwbDJ5Q2plMEJKSksya0ZlWmFzbFkzU1psSjlpZC1OSDY4S1ZJNmlrUHJfQU14aFEzMThpdWxrWGQ?oc=5",
-   "source": "연합뉴스",
-   "summary": "국산 AI반도체 딥엑스와 협업 내세운 삼성전자…'성공사례' 소개 연합뉴스",
-   "published": "2026-12-22T06:30:02+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "market"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "삼성전자, 하반기 TAI 지급률 확정…메모리 100%·생활가전 12.5%",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jLXBvei1iYmliZDR0NDBtcTl3RGQ0UV9qMkVqNjhqWUxFV253ZXFuRXVNQXdVaTEwU3JfTHNmSHo2THVTTGU2MEdQa3dmeWljcTRNWQ?oc=5",
-   "source": "이투데이",
-   "summary": "삼성전자, 하반기 TAI 지급률 확정…메모리 100%·생활가전 12.5% 이투데이",
-   "published": "2026-12-22T15:49:00+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "memory"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "삼성전자 하반기 성과급, 메모리 100%·스마트폰 25%",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WaGF1SFRJN3BNak9ZUFZoRFVFRVJ1NG1GQVZja1Nlc0FuUW9MeWlrUm1EdHU4R1FEVVlWZ1JTMGxsQW91QVVRNmVPRkhMcDZwZjVjUmVxNFBaUQ?oc=5",
-   "source": "아주경제",
-   "summary": "삼성전자 하반기 성과급, 메모리 100%·스마트폰 25% 아주경제",
-   "published": "2026-12-22T15:16:26+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "memory"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "삼성전자, 하반기 성과급 메모리 100% MX 25% 생활가전 12.5%",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDcno3bzdxR0p3M09wU003ZUJoWVY0QWhUUzV6X0NwdUthb2lhcXBVUlREVDc5TmxMOVN2c2o2TThvZmpxWlVWTnAxTDlad00tVmQxWG1iM0ZXdU5fQmR1S0kzcTY?oc=5",
-   "source": "뉴스1",
-   "summary": "삼성전자, 하반기 성과급 메모리 100% MX 25% 생활가전 12.5% 뉴스1",
-   "published": "2026-12-22T14:58:10+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "memory"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "삼성전자, '역대급 영업익' 반도체부문 성과급 100% 책정…'적자' 모바일은 25%",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JNEVadWx2WXRXcnJDWElmT2dRM0M1MHpNMTFUQmZ3LTJ6YVRyNWE1Vm1sdS1ybjg3RmNsU05kMmJaaGZpdXZXWlVWSlZacGNsVUNQTXgzNWR4VmllUjFmZdIBeEFVX3lxTFBIcFVRbnMzcno3eFg0cEZGYktrc0tmcmtKMlljZ1VDNy1wOFBIOWlqbVF2dTBRWXVObVVPUnJEaHFUTTdWbUZDUVdISUpROEFnN1FYYmd6NG9DM0lXbkp2SDc0bFNPSnlkbzlyaTFFbGozdFdLTzFSdA?oc=5",
-   "source": "뉴시스",
-   "summary": "삼성전자, '역대급 영업익' 반도체부문 성과급 100% 책정…'적자' 모바일은 25% 뉴시스",
-   "published": "2026-12-22T16:11:26+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "market"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "[테크M 리포트] HBM 왕좌 되찾고 영업익 500조 시대 연다…삼성전자, 2027년이 더 기대되는 이유",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tNnVRc1NPMnA1alVpUDRLRXhlMFkwTk9DTDkyUlJ2aGd2Sl9oOVd1aGdTNk1sQWZSTnZmaGpMeG1wRWhmcVJQdHFVVjFMSWlpSWJ1c2dDaWJ3NW1lTldKVHFIZ3oxUdIBakFVX3lxTFBqeWs3eFRZNXZfNUM5V3lwTFZMQVRfcndaa1dWYTJZODE4UDdCWm5rc1h6T3lOTmdRLWRWYTctbWVBWWdjUHFqTHQ1YlZmNFhZTnM5U2tWOVZTQjdtWFBaVXhPdEdQTFN2VEE?oc=5",
-   "source": "테크M",
-   "summary": "[테크M 리포트] HBM 왕좌 되찾고 영업익 500조 시대 연다…삼성전자, 2027년이 더 기대되는 이유 테크M",
-   "published": "2026-12-22T15:25:18+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "memory"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
-  },
-  {
-   "title": "[분석] 삼성전자, 내년 HBM 출하 1위 전망…점유율 40%",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDbXVmLTJZcDYzRE1WZGxObXNCbnNEcV83NEZrMWIxZzNJUTRlZkFJMENESXNMRWcyLTNfUkRJY3J1bzRIVElKdExiQ3BMaEZ5Z1lLR1dWTTN3YkFTRG85UWNscFJMOXViQnhydUVTakJEaWJa?oc=5",
-   "source": "파이낸셜포스트",
-   "summary": "[분석] 삼성전자, 내년 HBM 출하 1위 전망…점유율 40% 파이낸셜포스트",
-   "published": "2026-12-22T08:16:22+09:00",
-   "date": "2026-12-22",
-   "tags": [
-    "memory",
-    "market"
-   ],
-   "samsung": true,
-   "score": 10.0,
-   "feed": "삼성 파운드리"
   }
  ]
 }
